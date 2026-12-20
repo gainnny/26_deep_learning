@@ -1,0 +1,63 @@
+{
+  "checkpoint_created_utc": "2026-11-25T05:52:55.658122+00:00",
+  "stage": "completed_with_corrected_zinc_whitespace_parser",
+  "checkpoint_db": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\nr1h4_pipeline_checkpoint.sqlite",
+  "database_bytes": 1375477760,
+  "verified_counts": {
+    "molecules": 3349225,
+    "representatives": 1012579,
+    "ring_track_representatives": 1012579,
+    "eligible": 2455516,
+    "positive_controls": 3331
+  },
+  "completed_files": [
+    "data/known_nr1h4_inchikeys.txt",
+    "data/chembl_nr1h4_agonist_ec50.csv",
+    "experiment/target_selection_opentargets.csv",
+    "experiment/pdb_pocket_info.json",
+    "experiment/positive_controls.csv",
+    "data/merged_clean_pool.csv"
+  ],
+  "resume_from": "Rebuild Morgan radius=2/2048-bit fingerprints for eligible ring_count=0 pool; run LeaderPicker LazyBitVectorPick threshold distance 0.4; assign each molecule to a leader; then export selected representatives, counts, audit sample and figures.",
+  "resume_completed_utc": "2026-11-26T14:10:12.210732+00:00",
+  "resume_elapsed_seconds": 653.7,
+  "corrected_raw_counts_by_source": {
+    "ChEMBL37": 2897819,
+    "COCONUT": 738793,
+    "ZINC20": 71490
+  },
+  "corrected_raw_total": 3708102,
+  "zinc_rows": {
+    "actual_records": 71490,
+    "repeated_header_lines_skipped": 4,
+    "valid_standardized_records": 71490,
+    "rejected": {}
+  },
+  "resume_results": {
+    "unique_structures": 3412256,
+    "positive_controls": 3331,
+    "pains_removed": 200401,
+    "ro5_sa_removed": 691178,
+    "clean_pool": 2517346,
+    "cyclic_candidates": 2478105,
+    "cyclic_scaffolds": 770422,
+    "track_A_representatives": 1023406,
+    "acyclic_candidates": 39241,
+    "acyclic_clusters": 12093,
+    "track_B_representatives": 18217,
+    "total_representatives": 1041623,
+    "audit_rows": 6574,
+    "nearest_center_below_threshold": 0,
+    "invalid_smiles_examples_added": 0
+  },
+  "completed_outputs": [
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\data\\merged_clean_pool.csv",
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\positive_controls.csv",
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\counts.csv",
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\selected_representatives.csv",
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\audit_sample.csv",
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\fig1_filtering_funnel.png",
+    "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\fig2_scaffold_highlight.png"
+  ],
+  "fig2_render_verified": true
+}

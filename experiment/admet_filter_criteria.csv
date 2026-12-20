@@ -1,0 +1,8 @@
+stage,column,criterion,threshold,rationale_ko,sequential_dropped_count,JN3_reference_value,JN3_pass
+1,DILI,DILI < 0.50,0.5,간독성 우선 배제: 기저 간손상 악화 우려를 줄이는 보수적 초기 선별선.,8864,0.03245038911700249,True
+2,hERG,hERG < 0.50,0.5,hERG 위험 분류 점수가 높은 후보를 줄여 장기 복용 단계의 부정맥 liability를 낮추기 위한 선별선.,1195,0.29657527804374695,True
+2,AMES,AMES < 0.50,0.5,예측 돌연변이원성 양성 위험이 높은 후보를 제외하는 유전독성 경보 기준.,89,0.03514266759157181,True
+2,ClinTox,ClinTox < 0.50,0.5,임상 독성 양성 예측이 높은 후보를 줄이는 전신 독성 우선 기준.,0,0.12151706218719482,True
+3,HIA_Hou,HIA_Hou >= 0.70,0.7,경구 장관 흡수 가능성이 충분한 후보를 우선하는 기준.,12,0.9894471168518066,True
+3,Bioavailability_Ma,Bioavailability_Ma >= 0.35,0.35,카르복실산·고지용성 후보의 과도한 탈락을 피하면서 예측 생체이용률을 요구하는 완화 기준.,9,0.6166607141494751,True
+4,CYP3A4_Veith,CYP3A4_Veith < 0.70,0.7,CYP3A4 대사 상호작용 liability가 높은 후보를 줄여 병용 약물 위험을 완화하기 위한 기준.,0,0.0030820139218121767,True

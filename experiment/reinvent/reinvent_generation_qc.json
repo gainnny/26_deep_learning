@@ -1,0 +1,30 @@
+{
+  "raw_generated": 1200,
+  "valid_smiles": 1193,
+  "invalid_smiles": 7,
+  "unique_canonical_valid": 842,
+  "duplicate_valid": 351,
+  "PAINS_rejected": 19,
+  "SA_gt_4_5_rejected": 229,
+  "outside_seed_similarity_range_rejected": 211,
+  "known_InChIKey_rejected": 1,
+  "quality_similarity_novel_unique": 382,
+  "validity_rate": 0.9941666666666666,
+  "uniqueness_rate_valid": 0.7057837384744342,
+  "novelty_rate_after_all_filters": 1.0,
+  "novelty_definition": "exact InChIKey absent from data/chembl_nr1h4_agonist_ec50.csv and frozen experiment/selected_representatives.csv",
+  "active_top200": 200,
+  "source_top3": [
+    "105764",
+    "142376",
+    "191285"
+  ],
+  "seed_similarity_range": [
+    0.4,
+    0.85
+  ],
+  "model": "Morgan2048+RDKit6 LightGBM; reconstructed from recorded split/settings; no serialized model weights found",
+  "model_fit_n": 2215,
+  "rdkit": "2026.03.6",
+  "elapsed_seconds": 51.95
+}

@@ -1,0 +1,57 @@
+{
+  "pchembl_valid_rows": 2937,
+  "train_n": 2215,
+  "test_n": 722,
+  "scaffolds": 1198,
+  "train_scaffolds": 958,
+  "test_scaffolds": 240,
+  "test_scaffold_overlap": 0,
+  "seed": 42,
+  "split": "Bemis-Murcko group 80/20",
+  "pEC50_range": [
+    1.0,
+    10.05
+  ],
+  "model1": "Morgan radius 2 2048-bit + MW,cLogP,TPSA,HBD,HBA,RotBonds; LightGBM n_jobs=14",
+  "model2": "seyonec/ChemBERTa-zinc-base-v1 mean pooled embeddings + RDKit6; LightGBM",
+  "batch_size": 128,
+  "device": "cpu",
+  "versions": {
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "rdkit": "2026.03.6",
+    "lightgbm": "4.6.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.22.1",
+    "sklearn": "1.8.0"
+  },
+  "JN3_smiles": "C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+  "JN3_model1_pEC50": 5.088855175793042,
+  "JN3_model2_pEC50": 4.977098607904602,
+  "limitations": "Assay-specific small dataset; scaffold extrapolation and candidate domain shift limit calibration; not experimental potency.",
+  "elapsed_seconds": 2667.4094784259796,
+  "all_candidate_count": 1041623,
+  "eligible_count": 166202,
+  "admet_count": 10458,
+  "metrics": [
+    {
+      "model": "Morgan2048+RDKit6+LightGBM",
+      "MAE": 0.49354652917897024,
+      "RMSE": 0.6643303903120541,
+      "R2": 0.6605860371556611,
+      "ROC_AUC": 0.8745084141210901,
+      "PR_AUC": 0.9606787943718225,
+      "F1": 0.9017933390264731,
+      "JN3_predicted_pEC50": 5.088855175793042
+    },
+    {
+      "model": "ChemBERTa+RDKit6+LightGBM",
+      "MAE": 0.6003524329160128,
+      "RMSE": 0.8020018893755431,
+      "R2": 0.5053337878946461,
+      "ROC_AUC": 0.8688380281690141,
+      "PR_AUC": 0.9579694912667543,
+      "F1": 0.8862068965517241,
+      "JN3_predicted_pEC50": 4.977098607904602
+    }
+  ]
+}

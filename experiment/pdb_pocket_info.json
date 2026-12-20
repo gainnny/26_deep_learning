@@ -1,0 +1,36 @@
+{
+  "selected_pdb_id": "6HL1",
+  "selection_reason": "Highest-resolution (1.599 A) among the compared agonist-bound wild-type human NR1H4 X-ray structures; CDCA agonist is co-crystallized with NCoA-2 coactivator peptide.",
+  "protein_uniprot": "Q96RI1",
+  "ligand_id": "JN3",
+  "ligand_name": "CHENODEOXYCHOLIC ACID (CDCA)",
+  "coordinate_definition": "Arithmetic centroid of ligand heavy atoms from the bound ligand residue in the deposited PDB coordinates (Cartesian x/y/z, angstrom); ligand SDF is the RCSB idealized ligand structure.",
+  "ligand_heavy_atom_count": 28,
+  "center_x": 11.313,
+  "center_y": -14.166,
+  "center_z": 12.479,
+  "docking_box_angstrom": {
+    "x": 20.0,
+    "y": 20.0,
+    "z": 20.0
+  },
+  "pdb_file": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\data\\pdb\\nr1h4_6hl1.pdb",
+  "ligand_sdf_file": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\data\\pdb\\jn3.sdf",
+  "pdb_download_url": "https://files.rcsb.org/download/6HL1.pdb",
+  "ligand_download_url": "https://files.rcsb.org/ligands/download/JN3_ideal.sdf",
+  "entry_url": "https://www.rcsb.org/structure/6HL1",
+  "wild_type_status": "RCSB reports no engineered mutations (pdbx_mutation is null); deposited 6HL1 polymer sequence aligns to UniProt Q96RI1 with 100.0% identity over 229 aligned residues. This is a ligand-binding-domain construct, not full-length NR1H4.",
+  "uniprot_sequence_comparison": {
+    "uniprot_accession": "Q96RI1",
+    "uniprot_sequence_length": 486,
+    "pdb_id": "6HL1",
+    "polymer_entity_id": "1",
+    "pdb_construct_sequence_length": 232,
+    "rcsb_reported_mutations": null,
+    "aligned_residues": 229,
+    "identical_residues": 229,
+    "sequence_identity": 1.0,
+    "uniprot_fasta_url": "https://rest.uniprot.org/uniprotkb/Q96RI1.fasta",
+    "rcsb_polymer_entity_url": "https://data.rcsb.org/rest/v1/core/polymer_entity/6HL1/1"
+  }
+}

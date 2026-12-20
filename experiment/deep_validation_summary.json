@@ -1,0 +1,180 @@
+{
+  "source_files": [
+    "docking_results_200.csv",
+    "reinvent_top_analogs.csv"
+  ],
+  "descriptors": "RDKit heavy atom count, Crippen MolLogP",
+  "affinity_mapping": "Source column vina_affinity_kcal_mol (GNINA minimizedAffinity)",
+  "n_docking_candidates": 200,
+  "n_reinvent_top30": 30,
+  "LE_threshold_kcal_mol_per_HA": 0.3,
+  "parent_200_LE_pass_count": 184,
+  "reinvent_top30_LE_pass_count": 10,
+  "affinity_vs_heavy_atom_count_pearson_r": -0.5935235921490696,
+  "key_LE_LLE_comparison": {
+    "105764": {
+      "LE": 0.3254565,
+      "LLE": 2.904675133896476,
+      "heavy_atom_count": 40,
+      "MolLogP": 3.8092000000000015,
+      "gnina_affinity_kcal_mol": -13.01826
+    },
+    "REINVENT_001": {
+      "LE": 0.3110907142857143,
+      "LLE": 2.867468370218297,
+      "heavy_atom_count": 42,
+      "MolLogP": 3.925100000000002,
+      "gnina_affinity_kcal_mol": -13.06581
+    },
+    "JN3": {
+      "LE": 0.4464092857142857,
+      "LLE": null,
+      "heavy_atom_count": 28,
+      "MolLogP": 4.477900000000004,
+      "gnina_affinity_kcal_mol": -12.49946
+    }
+  },
+  "large_low_LE_examples": [
+    {
+      "candidate_ID": "REINVENT_013",
+      "molecular_weight": 596.7650000000002,
+      "heavy_atom_count": 43,
+      "gnina_affinity_kcal_mol": -8.55284,
+      "LE_kcal_mol_per_heavy_atom": 0.1989032558139535,
+      "LLE": 3.3038932768973845
+    },
+    {
+      "candidate_ID": "REINVENT_009",
+      "molecular_weight": 600.7530000000004,
+      "heavy_atom_count": 43,
+      "gnina_affinity_kcal_mol": -9.9309,
+      "LE_kcal_mol_per_heavy_atom": 0.2309511627906976,
+      "LLE": 3.5399355825053505
+    },
+    {
+      "candidate_ID": "REINVENT_026",
+      "molecular_weight": 645.7710000000005,
+      "heavy_atom_count": 45,
+      "gnina_affinity_kcal_mol": -10.99049,
+      "LE_kcal_mol_per_heavy_atom": 0.2442331111111111,
+      "LLE": 2.9457501312261742
+    },
+    {
+      "candidate_ID": "REINVENT_028",
+      "molecular_weight": 557.7090000000005,
+      "heavy_atom_count": 39,
+      "gnina_affinity_kcal_mol": -10.12903,
+      "LE_kcal_mol_per_heavy_atom": 0.259718717948718,
+      "LLE": 3.090846386278959
+    },
+    {
+      "candidate_ID": "REINVENT_025",
+      "molecular_weight": 552.6640000000004,
+      "heavy_atom_count": 40,
+      "gnina_affinity_kcal_mol": -10.4207,
+      "LE_kcal_mol_per_heavy_atom": 0.2605175,
+      "LLE": 1.9181555729849684
+    }
+  ],
+  "moderate_MW_LE_pass_examples": [
+    {
+      "candidate_ID": "665055",
+      "molecular_weight": 138.254,
+      "heavy_atom_count": 10,
+      "gnina_affinity_kcal_mol": -5.48721,
+      "LE_kcal_mol_per_heavy_atom": 0.548721,
+      "LLE": 2.676439205997985
+    },
+    {
+      "candidate_ID": "1033695",
+      "molecular_weight": 130.18699999999998,
+      "heavy_atom_count": 9,
+      "gnina_affinity_kcal_mol": -4.85152,
+      "LE_kcal_mol_per_heavy_atom": 0.5390577777777777,
+      "LLE": 4.830179386601286
+    },
+    {
+      "candidate_ID": "CHEMBL42013|4759",
+      "molecular_weight": 130.18699999999998,
+      "heavy_atom_count": 9,
+      "gnina_affinity_kcal_mol": -4.83857,
+      "LE_kcal_mol_per_heavy_atom": 0.5376188888888889,
+      "LLE": 4.986352761009261
+    },
+    {
+      "candidate_ID": "77890",
+      "molecular_weight": 142.286,
+      "heavy_atom_count": 10,
+      "gnina_affinity_kcal_mol": -5.19318,
+      "LE_kcal_mol_per_heavy_atom": 0.519318,
+      "LLE": 2.3370452526622847
+    },
+    {
+      "candidate_ID": "555142",
+      "molecular_weight": 142.19799999999998,
+      "heavy_atom_count": 10,
+      "gnina_affinity_kcal_mol": -5.18214,
+      "LE_kcal_mol_per_heavy_atom": 0.5182140000000001,
+      "LLE": 4.371751656751231
+    }
+  ],
+  "flexible_docking_protocol": {
+    "engine": "GNINA v1.3.3",
+    "option": "--flexdist 3.5",
+    "search": "--local_only; one input rigid pose per molecule; exhaustiveness=1; num_modes=1",
+    "rigid_score_source": "Existing protocol-matched GNINA minimizedAffinity/vina_affinity_kcal_mol"
+  },
+  "flexible_docking": [
+    {
+      "candidate_ID": "JN3",
+      "rigid_affinity_kcal_mol": -12.49946,
+      "flexible_affinity_kcal_mol": -12.72854,
+      "delta_flexible_minus_rigid_kcal_mol": -0.2290800000000015,
+      "flexible_residues": "A:287 A:294 A:328 A:329 A:331 A:332 A:335 A:352 A:357 A:361 A:369 A:447"
+    },
+    {
+      "candidate_ID": "105764",
+      "rigid_affinity_kcal_mol": -13.01826,
+      "flexible_affinity_kcal_mol": -13.59041,
+      "delta_flexible_minus_rigid_kcal_mol": -0.5721500000000006,
+      "flexible_residues": "A:265 A:290 A:297 A:331 A:332 A:335 A:352 A:361 A:450"
+    },
+    {
+      "candidate_ID": "142376",
+      "rigid_affinity_kcal_mol": -12.23412,
+      "flexible_affinity_kcal_mol": -13.16787,
+      "delta_flexible_minus_rigid_kcal_mol": -0.93375,
+      "flexible_residues": "A:260 A:290 A:294 A:297 A:301 A:331 A:332 A:335 A:352 A:357 A:361 A:386 A:450"
+    },
+    {
+      "candidate_ID": "191285",
+      "rigid_affinity_kcal_mol": -12.81461,
+      "flexible_affinity_kcal_mol": -13.43742,
+      "delta_flexible_minus_rigid_kcal_mol": -0.6228099999999994,
+      "flexible_residues": "A:260 A:290 A:294 A:297 A:298 A:331 A:332 A:335 A:352 A:361 A:386 A:450"
+    },
+    {
+      "candidate_ID": "REINVENT_001",
+      "rigid_affinity_kcal_mol": -13.06581,
+      "flexible_affinity_kcal_mol": -13.64929,
+      "delta_flexible_minus_rigid_kcal_mol": -0.5834799999999998,
+      "flexible_residues": "A:260 A:264 A:290 A:294 A:297 A:298 A:328 A:331 A:332 A:335 A:352 A:386 A:447"
+    },
+    {
+      "candidate_ID": "REINVENT_002",
+      "rigid_affinity_kcal_mol": -12.96548,
+      "flexible_affinity_kcal_mol": -13.31099,
+      "delta_flexible_minus_rigid_kcal_mol": -0.3455100000000008,
+      "flexible_residues": "A:260 A:290 A:294 A:297 A:331 A:332 A:335 A:361 A:369 A:386 A:447"
+    },
+    {
+      "candidate_ID": "REINVENT_003",
+      "rigid_affinity_kcal_mol": -12.52196,
+      "flexible_affinity_kcal_mol": -13.2321,
+      "delta_flexible_minus_rigid_kcal_mol": -0.7101400000000009,
+      "flexible_residues": "A:264 A:290 A:294 A:297 A:298 A:328 A:331 A:332 A:335 A:352 A:361 A:386 A:447"
+    }
+  ],
+  "interpretation": "Flexible scores are local induced-fit refinements from existing rigid poses. More negative is better within this scoring protocol; changes are docking-score shifts, not measured binding-energy changes. JN3 lacks pred_pec50 in provided project data, so LLE is missing.",
+  "flexible_score_shift_interpretation": "All seven local flexible runs scored more favorably than their rigid reference (delta range -0.93 to -0.23 kcal/mol); the largest shift was for 142376. This supports sensitivity to side-chain relaxation under this setup, but is not evidence of experimental affinity improvement."
+}

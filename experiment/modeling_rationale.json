@@ -1,0 +1,420 @@
+{
+  "dataset": {
+    "source": "data/chembl_nr1h4_agonist_ec50.csv",
+    "rows_total_unique_structures": 2993,
+    "rows_with_numeric_pChEMBL_and_valid_SMILES": 2937,
+    "train_compounds": 2215,
+    "test_compounds": 722,
+    "train_scaffolds": 958,
+    "test_scaffolds": 240,
+    "overlap": 0,
+    "split": "GroupShuffleSplit by Bemis-Murcko scaffold, test_size=0.2, random_state=42; exactly reproduces historical 240 test scaffolds"
+  },
+  "features": {
+    "baseline": "Morgan radius 2 2048 bits + six RDKit properties",
+    "expanded": "Morgan 2048 + MACCS keys 166 (key indices 1–166) + all RDKit Descriptors.descList 2D descriptors",
+    "expanded_dimension": 2431,
+    "descriptor_count": 217,
+    "cleaning": "nonfinite values mapped to missing; 0.5th/99.5th percentile clipping and median imputation; clipping limits and medians fit on training fold only; outer test transformed from training statistics"
+  },
+  "why": {
+    "feature_expansion": "MACCS 키는 방향족성·헤테로원자·작용기 패턴을 사람이 해석 가능한 구조 키로 보완하고, RDKit 2D 전체 기술자는 크기·전자·위상·수소결합·유연성 등 Morgan 국소 환경에 덜 직접적인 전역 분자 특성을 추가해 작용기 인식과 화학공간 요약을 넓힌다. 단, 설명자 중복과 고차원성은 소규모 QSAR에서 과적합 위험을 높일 수 있다.",
+    "tree_ensemble": "LightGBM·CatBoost·XGBoost는 분할, 부스팅 및 정규화 특성이 달라 개별 트리 편향과 분산을 상쇄할 수 있다. 학습 데이터 안의 5-fold scaffold CV와 Optuna로 하이퍼파라미터를 고르고, 같은 CV의 OOF 예측으로 비음수 합 1 가중치를 정해 테스트 누수를 피한다. 다만 작은 데이터에서 튜닝 자체가 CV 잡음을 추적할 수 있다.",
+    "chemberta_finetuning": "사전학습 SMILES 표현을 NR1H4 EC50 라벨에 직접 적응시키면 일반 화학 문법 표현을 타깃 관련 결합·작용기 문맥에 조정할 가능성이 있다. 업데이트 범위를 마지막 인코더 블록과 회귀 헤드로 제한해 2,215개 학습 표본에서 전층 미세조정보다 과적합·망각을 억제한다. 타깃 assay가 적어 파인튜닝이 불안정하거나 기존 표현보다 성능이 낮을 수 있다."
+  },
+  "tuning": {
+    "framework": "Optuna TPE",
+    "trials_each": 20,
+    "inner_validation": "5-fold GroupKFold over Bemis-Murcko scaffolds within outer training set",
+    "objective": "mean validation MAE",
+    "best_params": {
+      "lgb": {
+        "n_estimators": 660,
+        "learning_rate": 0.024901687964716444,
+        "num_leaves": 34,
+        "max_depth": 10,
+        "min_child_samples": 33,
+        "subsample": 0.8913378103922247,
+        "colsample_bytree": 0.8140468266107448,
+        "reg_lambda": 0.7748340718977852
+      },
+      "cat": {
+        "iterations": 779,
+        "depth": 8,
+        "learning_rate": 0.020583280830921195,
+        "l2_leaf_reg": 0.35150124658354953,
+        "random_strength": 1.6588972810547145
+      },
+      "xgb": {
+        "n_estimators": 720,
+        "max_depth": 9,
+        "learning_rate": 0.0711988219576168,
+        "subsample": 0.8573743953803181,
+        "colsample_bytree": 0.657488441937024,
+        "reg_lambda": 0.16710580319428564,
+        "reg_alpha": 2.5522405624387547e-05,
+        "min_child_weight": 9.452397661036288
+      }
+    },
+    "best_cv_mae": {
+      "lgb": 0.4822783384233177,
+      "cat": 0.48273777671136375,
+      "xgb": 0.4836339993797236
+    },
+    "tree_weights": [
+      0.38244285756983465,
+      0.36646626896265777,
+      0.2510908734675077
+    ],
+    "tree_oof_mae": 0.47562204213864945,
+    "hybrid_rule": "50:50 arithmetic mean of tuned tree ensemble and fine-tuned ChemBERTa; fixed before test evaluation"
+  },
+  "finetuning": {
+    "model": "seyonec/ChemBERTa-zinc-base-v1",
+    "trainable": "last encoder layer and regression head; earlier encoder layers frozen",
+    "epochs": 4,
+    "batch_size": 32,
+    "optimizer": "AdamW lr 2e-5, weight_decay 0.01",
+    "epoch_train_mse": [
+      16.84472524864333,
+      0.7482128713812147,
+      0.6169537859303611,
+      0.5928014589207513
+    ],
+    "device": "cpu"
+  },
+  "metrics": [
+    {
+      "model": "Morgan2048+RDKit6+LightGBM",
+      "MAE": 0.4935465291789702,
+      "RMSE": 0.6643303903120541,
+      "R2": 0.6605860371556611,
+      "ROC_AUC": 0.8745084141210901,
+      "PR_AUC": 0.9606787943718224,
+      "F1": 0.9017933390264732,
+      "JN3_predicted_pEC50": 5.088855175793042,
+      "evaluation": "historical dedicated regression/classifier heads; same scaffold split"
+    },
+    {
+      "model": "ChemBERTa+RDKit6+LightGBM",
+      "MAE": 0.6003524329160128,
+      "RMSE": 0.8020018893755431,
+      "R2": 0.5053337878946461,
+      "ROC_AUC": 0.8688380281690141,
+      "PR_AUC": 0.9579694912667543,
+      "F1": 0.8862068965517241,
+      "JN3_predicted_pEC50": 4.977098607904602,
+      "evaluation": "historical dedicated regression/classifier heads; same scaffold split"
+    },
+    {
+      "model": "Expanded LightGBM",
+      "MAE": 0.5072648392044743,
+      "RMSE": 0.6916063198274289,
+      "R2": 0.632142706983284,
+      "ROC_AUC": 0.8771263947320285,
+      "PR_AUC": 0.9637832279058058,
+      "F1": 0.8953687821612349,
+      "JN3_predicted_pEC50": 5.1033613933061845,
+      "evaluation": "same 722 held-out compounds; 240 held-out Bemis-Murcko scaffolds; regression score threshold 6 for classification"
+    },
+    {
+      "model": "Optuna Tree Ensemble",
+      "MAE": 0.524251281077721,
+      "RMSE": 0.7151071903671955,
+      "R2": 0.6067182858933772,
+      "ROC_AUC": 0.8764747576367294,
+      "PR_AUC": 0.9628052727804213,
+      "F1": 0.9011925042589438,
+      "JN3_predicted_pEC50": 5.057141057393383,
+      "evaluation": "same 722 held-out compounds; 240 held-out Bemis-Murcko scaffolds; regression score threshold 6 for classification"
+    },
+    {
+      "model": "Fine-tuned ChemBERTa",
+      "MAE": 0.6988006191256816,
+      "RMSE": 0.9056786537808814,
+      "R2": 0.36917379201194933,
+      "ROC_AUC": 0.7995758642765686,
+      "PR_AUC": 0.9400584588381828,
+      "F1": 0.8643042350907519,
+      "JN3_predicted_pEC50": 5.228659629821777,
+      "evaluation": "same 722 held-out compounds; 240 held-out Bemis-Murcko scaffolds; regression score threshold 6 for classification"
+    },
+    {
+      "model": "Final Hybrid Ensemble (B+C)",
+      "MAE": 0.5818124088401146,
+      "RMSE": 0.7798339738543614,
+      "R2": 0.5323017258081583,
+      "ROC_AUC": 0.8533359246387415,
+      "PR_AUC": 0.9568852652164974,
+      "F1": 0.8775862068965518,
+      "JN3_predicted_pEC50": 5.142900343607581,
+      "evaluation": "same 722 held-out compounds; 240 held-out Bemis-Murcko scaffolds; regression score threshold 6 for classification"
+    }
+  ],
+  "performance_change_vs_historical_lightgbm": {
+    "Expanded LightGBM": {
+      "MAE": 0.01371831002550411,
+      "RMSE": 0.02727592951537483,
+      "R2": -0.0284433301723771,
+      "ROC_AUC": 0.0026179806109383197,
+      "PR_AUC": 0.003104433533983486,
+      "F1": -0.00642455686523824
+    },
+    "Optuna Tree Ensemble": {
+      "MAE": 0.030704751898750826,
+      "RMSE": 0.0507768000551414,
+      "R2": -0.053867751262283936,
+      "ROC_AUC": 0.0019663435156392906,
+      "PR_AUC": 0.0021264784085989197,
+      "F1": -0.0006008347675293679
+    },
+    "Fine-tuned ChemBERTa": {
+      "MAE": 0.2052540899467114,
+      "RMSE": 0.24134826346882732,
+      "R2": -0.2914122451437118,
+      "ROC_AUC": -0.07493254984452158,
+      "PR_AUC": -0.02062033553363951,
+      "F1": -0.037489103935721246
+    },
+    "Final Hybrid Ensemble (B+C)": {
+      "MAE": 0.08826587966114446,
+      "RMSE": 0.11550358354230728,
+      "R2": -0.12828431134750284,
+      "ROC_AUC": -0.021172489482348622,
+      "PR_AUC": -0.0037935291553249373,
+      "F1": -0.024207132129921427
+    }
+  },
+  "jn3": {
+    "SMILES": "C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+    "expanded_LightGBM_pEC50": 5.1033613933061845,
+    "tree_ensemble_pEC50": 5.057141057393383,
+    "finetuned_ChemBERTa_pEC50": 5.228659629821777,
+    "hybrid_pEC50": 5.142900343607581
+  },
+  "candidates": {
+    "count": 10458,
+    "columns_added": [
+      "tree_ensemble_pec50",
+      "finetuned_chemberta_pec50",
+      "upgraded_ensemble_pec50"
+    ],
+    "ensemble_formula": "mean(tree_ensemble_pec50, finetuned_chemberta_pec50)",
+    "backup": "experiment/active_candidates_for_admet_pre_upgrade_20261127.csv"
+  },
+  "limitations": [
+    "활성 pChEMBL 표본은 고유 구조 2,993개 중 수치 라벨·유효 SMILES 2,937개이며 외부 화학공간에 비해 작다.",
+    "scaffold split은 골격 단위 외삽을 평가하지만 표적 결합 친화도나 agonist 효능 인과성을 보장하지 않는다.",
+    "Optuna의 20회 탐색은 제한된 탐색이며 선택된 CV 최고 성능에는 선택 편향이 남는다.",
+    "JN3는 학습 분포 밖일 수 있고 예측값은 실측 EC50의 대체값이 아니다.",
+    "후보 재점수화와 모델 비교는 학습 중 pChEMBL label 정의 및 평균 결합 가정에 의존한다."
+  ],
+  "runtime_seconds": 9641.584614038467,
+  "versions": {
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "rdkit": "2026.03.6",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10",
+    "xgboost": "2.1.4",
+    "optuna": "4.8.0",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.22.1",
+    "sklearn": "1.8.0"
+  },
+  "admet_screen": {
+    "package": "ADMET-AI",
+    "version": "2.0.1",
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+    "executable": "C:\\Users\\user\\miniconda3\\python.exe",
+    "conda_environment": "base; the separately named admet_ai environment is empty Python 3.14 and does not contain the package",
+    "batch_size": 512,
+    "raw_admet_ai_output_columns": 104,
+    "interpretation": "ADMET-AI returns 52 property columns (ADMET plus physicochemical) and 52 DrugBank percentile columns.",
+    "input_candidates": 10458,
+    "JN3_reference": {
+      "control": "JN3 6HL1 co-crystal ligand (CDCA reference)",
+      "canonical_smiles": "C[C@H](CCC(=O)O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C",
+      "DILI": 0.03245038911700249,
+      "hERG": 0.29657527804374695,
+      "AMES": 0.03514266759157181,
+      "ClinTox": 0.12151706218719482,
+      "HIA_Hou": 0.9894471168518066,
+      "Bioavailability_Ma": 0.6166607141494751,
+      "CYP3A4_Veith": 0.0030820139218121767
+    },
+    "criteria": [
+      {
+        "column": "DILI",
+        "operator": "<",
+        "threshold": 0.5,
+        "rationale_ko": "간독성 우선 배제: 기저 간손상 악화 우려를 줄이는 보수적 초기 선별선.",
+        "sequential_dropped_count": 8864,
+        "JN3_reference_value": 0.03245038911700249,
+        "JN3_pass": true
+      },
+      {
+        "column": "hERG",
+        "operator": "<",
+        "threshold": 0.5,
+        "rationale_ko": "hERG 위험 분류 점수가 높은 후보를 줄여 장기 복용 단계의 부정맥 liability를 낮추기 위한 선별선.",
+        "sequential_dropped_count": 1195,
+        "JN3_reference_value": 0.29657527804374695,
+        "JN3_pass": true
+      },
+      {
+        "column": "AMES",
+        "operator": "<",
+        "threshold": 0.5,
+        "rationale_ko": "예측 돌연변이원성 양성 위험이 높은 후보를 제외하는 유전독성 경보 기준.",
+        "sequential_dropped_count": 89,
+        "JN3_reference_value": 0.03514266759157181,
+        "JN3_pass": true
+      },
+      {
+        "column": "ClinTox",
+        "operator": "<",
+        "threshold": 0.5,
+        "rationale_ko": "임상 독성 양성 예측이 높은 후보를 줄이는 전신 독성 우선 기준.",
+        "sequential_dropped_count": 0,
+        "JN3_reference_value": 0.12151706218719482,
+        "JN3_pass": true
+      },
+      {
+        "column": "HIA_Hou",
+        "operator": ">=",
+        "threshold": 0.7,
+        "rationale_ko": "경구 장관 흡수 가능성이 충분한 후보를 우선하는 기준.",
+        "sequential_dropped_count": 12,
+        "JN3_reference_value": 0.9894471168518066,
+        "JN3_pass": true
+      },
+      {
+        "column": "Bioavailability_Ma",
+        "operator": ">=",
+        "threshold": 0.35,
+        "rationale_ko": "카르복실산·고지용성 후보의 과도한 탈락을 피하면서 예측 생체이용률을 요구하는 완화 기준.",
+        "sequential_dropped_count": 9,
+        "JN3_reference_value": 0.6166607141494751,
+        "JN3_pass": true
+      },
+      {
+        "column": "CYP3A4_Veith",
+        "operator": "<",
+        "threshold": 0.7,
+        "rationale_ko": "CYP3A4 대사 상호작용 liability가 높은 후보를 줄여 병용 약물 위험을 완화하기 위한 기준.",
+        "sequential_dropped_count": 0,
+        "JN3_reference_value": 0.0030820139218121767,
+        "JN3_pass": true
+      }
+    ],
+    "stage_counts": [
+      {
+        "stage": "input",
+        "passed_count": 10458,
+        "dropped_count": 0,
+        "remaining_track_A": 9958,
+        "remaining_track_B": 500,
+        "notes": "10,458 input candidates"
+      },
+      {
+        "stage": "stage1_DILI",
+        "passed_count": 1594,
+        "dropped_count": 8864,
+        "remaining_track_A": 1115,
+        "remaining_track_B": 479,
+        "notes": "DILI < 0.50"
+      },
+      {
+        "stage": "stage2_systemic_toxicity",
+        "passed_count": 310,
+        "dropped_count": 1284,
+        "remaining_track_A": 41,
+        "remaining_track_B": 269,
+        "notes": "Sequential hERG, AMES, ClinTox < 0.50"
+      },
+      {
+        "stage": "stage3_oral_absorption",
+        "passed_count": 289,
+        "dropped_count": 21,
+        "remaining_track_A": 40,
+        "remaining_track_B": 249,
+        "notes": "Sequential HIA_Hou >= 0.70, Bioavailability_Ma >= 0.35"
+      },
+      {
+        "stage": "stage4_CYP3A4",
+        "passed_count": 289,
+        "dropped_count": 0,
+        "remaining_track_A": 40,
+        "remaining_track_B": 249,
+        "notes": "CYP3A4_Veith < 0.70"
+      },
+      {
+        "stage": "final_docking_selected",
+        "passed_count": 200,
+        "dropped_count": 89,
+        "remaining_track_A": 34,
+        "remaining_track_B": 166,
+        "notes": "priority_score ranked, with Track B quota where applicable"
+      }
+    ],
+    "priority_formula": "predicted_pEC50 - 1.5 * DILI + 0.3 * Bioavailability_Ma",
+    "primary_potency": "original Morgan+RDKit6 LightGBM predicted_pEC50; upgraded_ensemble_pec50 retained for side-by-side comparison",
+    "final_docking_count": 200,
+    "final_track_A_B": {
+      "A": 34,
+      "B": 166
+    },
+    "elapsed_seconds": 668.2176895141602,
+    "pharmacology_rationale_ko": "간손상 악화 가능성을 줄이는 DILI 우선 필터 후, hERG·AMES·ClinTox로 전신 독성 경보를 낮추고, HIA·경구 생체이용률 조건으로 투여 경로 적합성을 고려한 다음 CYP3A4 상호작용 liability를 제한했다. priority_score는 사용자가 정한 작동제 활성·간독성·경구 생체이용률 절충식이다. 이는 임상 위험-편익 검증이나 MASH 치료 적합성 판정이 아니라 도킹 후보 우선순위 휴리스틱이다.",
+    "JN3_interpretation_ko": "JN3 단일 리간드의 예측값을 각 분류 모델의 비교 기준점으로 저장했다. JN3는 이들 endpoint의 실측 기준값이 아니므로 후보와의 차이를 임상 안전성 또는 노출 차이로 해석하지 않는다.",
+    "limitations_ko": [
+      "ADMET-AI 예측은 실험 측정값이 아니며 calibration·불확실성 구간을 계산하지 않았다.",
+      "필터 임계값과 priority 계수는 사용자 지정 가상 스크리닝 기준으로 임상 사용 안전성 경계를 뜻하지 않는다.",
+      "단일 JN3 기준값은 endpoint별 참값을 제공하지 않으며 scaffold·물성 분포 차이에 취약하다.",
+      "통과는 NR1H4 활성이나 MASH 효능, 간질환 환자에서의 안전성·병용 적합성을 증명하지 않으며 실험 검증이 필요하다."
+    ],
+    "merged_column_collision_resolution": "The candidate input already had a QED column; the ADMET-AI physicochemical QED output is named ADMET_QED in merged candidate and docking CSVs to keep both values without duplicate headers."
+  },
+  "docking_2026_11_27": {
+    "engine": "GNINA v1.3.3 (Docker image gnina/gnina:v1.3.3), CPU, 14 concurrent jobs, exhaustiveness 8, 5 poses, CNN rescoring; receptor PDBQT prepared with bundled Open Babel at pH 7.4.",
+    "receptor_preparation": "Retained ATOM protein records from 6HL1; excluded HETATM records including crystallographic waters and co-crystal ligand.",
+    "redocking": {
+      "engine": "GNINA v1.3.3 (Docker image gnina/gnina:v1.3.3)",
+      "receptor": "protein ATOM records only; water, hetero ligands and additives removed; Open Babel pH 7.4 protonation/PDBQT",
+      "ligand": "JN3 crystal SDF rigid-body randomized (seed 20261127), redocked in recorded 20 A box",
+      "seed": 4271,
+      "heavy_atom_rmsd_angstrom": 1.5784846890314634,
+      "passes_rmsd_lt_2A": true,
+      "best_pose_properties": {
+        "minimizedAffinity": "-12.49946",
+        "CNNscore": "0.9654528499",
+        "CNNaffinity": "7.5934600830",
+        "CNN_VS": "7.3311276436",
+        "CNNaffinity_variance": "0.0752614662"
+      },
+      "validation_note": "GNINA reported affinity/CNN properties are retained verbatim from output SDF."
+    },
+    "screening_counts": {
+      "input": 200,
+      "successfully_docked": 200,
+      "failed_or_not_docked": 0,
+      "failure": null
+    },
+    "track_comparison": {
+      "Track A cyclic": {
+        "n": 34,
+        "mean_minimized_affinity_kcal_mol": -7.564708235294116,
+        "best_minimized_affinity_kcal_mol": -13.01826
+      },
+      "Track B acyclic": {
+        "n": 166,
+        "mean_minimized_affinity_kcal_mol": -5.092665421686747,
+        "best_minimized_affinity_kcal_mol": -8.27175
+      }
+    },
+    "interpretation_ko": "이번 도킹 세트에서 Track A 고리형은 Track B 비고리형보다 평균 및 최고 GNINA affinity가 더 음수였다(평균 -7.54 대 -5.09 kcal/mol, 최고 -13.02 대 -8.27 kcal/mol). 고리 골격의 구조적 강직성이 포켓 상보성에 유리했던 일부 후보와 일치한다. 그러나 앞선 2D ADMET 통과 풀은 비고리형이 더 많았으므로(249 대 40), track별 후보 분포와 단계별 선택 편향을 고려해야 하며 도킹만으로 전체 계열의 효능을 결론내릴 수 없다.",
+    "ranking_definition": "final_score = 0.40 × within-set pEC50 percentile + 0.20 × inverse DILI percentile + 0.40 × inverse GNINA minimized-affinity percentile. Descriptive ranking heuristic, not a calibrated probability or free energy.",
+    "conformer_exception_ko": "CHEMBL2229479의 기본 chirality-enforced ETKDG embedding 실패 후, ETKDGv3 enforceChirality=False를 사용해 다중 seed를 시도하고 원래 SMILES의 세 CIP 입체중심과 모두 일치하는 seed 17 conformer를 선택한 뒤 MMFF94 최적화했다. 후보를 제외하지 않고 200/200 도킹했다.",
+    "limitations_ko": "GNINA affinity는 경험적 scoring estimate이며 실험적 결합 자유에너지나 효능이 아니다. CNNscore/CNNaffinity는 학습 데이터와 표적 화학공간에 의존한다. 단일 정적 수용체 구조, 단백질 유연성·용매·결정 water 제외, protonation/tautomer 및 stereochemistry 오차, 제한된 conformer/탐색 횟수, 크기·전하·유연성 편향이 결과에 영향을 준다. JN3 재도킹은 이 프로토콜의 기하학적 재현성을 지지하지만 새로운 scaffold 예측력을 검증하지 않는다. 실험 및 대체 receptor/pose 재현성 확인이 필요하다."
+  }
+}

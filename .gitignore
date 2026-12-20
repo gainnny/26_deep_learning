@@ -1,0 +1,17 @@
+
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.sdf.gz
+*.tar.gz
+*.zip
+data/chembl_37_id_smiles.txt
+data/coconut_csv_lite-11-2026.csv
+data/zinc20_druglike_subset.smi
+data/merged_clean_pool.csv
+experiment/selected_representatives.csv
+experiment/*.sqlite
+.agents/
+.opencode/
+AGENTS.md
+experiment/archive/

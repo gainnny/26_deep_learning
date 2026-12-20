@@ -1,0 +1,57 @@
+{
+  "accessed_utc": "2026-11-25T03:27:34.388645+00:00",
+  "source_file": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\data\\ZINC-downloader-2D-smi.uri",
+  "source_line_count": 720,
+  "sampling_method": "systematic sampling across the ordered ZINC tranche URI list",
+  "sampling_interval": 200,
+  "selected_zero_based_indices": [
+    0,
+    200,
+    400,
+    600
+  ],
+  "selected_line_numbers": [
+    1,
+    201,
+    401,
+    601
+  ],
+  "sampling_rationale": "The tranche list is ordered across ZINC molecular-weight and LogP bins. Taking evenly spaced tranche positions avoids drawing all selected records from neighboring bins and gives a reproducible, coarse coverage of the configured MW/LogP tranche grid; this is tranche-level stratification/coverage, not uniform random sampling of individual molecules.",
+  "tranches": [
+    {
+      "zero_based_index": 0,
+      "line_number": 1,
+      "url": "https://files.docking.org/2D/BA/BAAA.smi",
+      "http_status": 200,
+      "download_bytes": 65237,
+      "line_count": 1365
+    },
+    {
+      "zero_based_index": 200,
+      "line_number": 201,
+      "url": "https://files.docking.org/2D/BD/BDAA.smi",
+      "http_status": 200,
+      "download_bytes": 2066824,
+      "line_count": 52161
+    },
+    {
+      "zero_based_index": 400,
+      "line_number": 401,
+      "url": "https://files.docking.org/2D/BG/BGAA.smi",
+      "http_status": 200,
+      "download_bytes": 658253,
+      "line_count": 17467
+    },
+    {
+      "zero_based_index": 600,
+      "line_number": 601,
+      "url": "https://files.docking.org/2D/BJ/BJAA.smi",
+      "http_status": 200,
+      "download_bytes": 19976,
+      "line_count": 501
+    }
+  ],
+  "merged_output": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\data\\zinc20_druglike_subset.smi",
+  "merged_bytes": 2810286,
+  "merged_line_count": 71494
+}

@@ -1,0 +1,15 @@
+{
+  "input_admet_pass": 30,
+  "selected_for_docking": 30,
+  "docked_successfully": 30,
+  "failed": 0,
+  "engine": "GNINA v1.3.3, CPU, 14 workers, exhaustiveness 8, 5 poses, CNN rescore",
+  "parent_affinity_kcal_mol": {
+    "105764": -13.01826,
+    "142376": -12.23412,
+    "191285": -12.81461,
+    "JN3": -12.49946
+  },
+  "elapsed_seconds": 0.3,
+  "dock_errors": []
+}

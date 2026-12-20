@@ -1,0 +1,15 @@
+{
+  "run_id": "20261216T131340739778Z",
+  "status": "blocked_before_ligand_generation",
+  "reason": "Exact full-InChIKey preservation is incompatible with generating one specified 3D stereoisomer for source molecules with unresolved stereo.",
+  "candidate_counts": {
+    "main_total": 200,
+    "main_eligible": 147,
+    "main_blocked": 53,
+    "reinvent_total": 30,
+    "reinvent_eligible": 22,
+    "reinvent_blocked": 8
+  },
+  "preflight_report": "runs\\20261216T131340739778Z\\source_stereo_preflight.csv",
+  "gnina_started": false
+}

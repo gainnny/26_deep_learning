@@ -1,0 +1,6588 @@
+[
+  {
+    "index": 0,
+    "status": "ok",
+    "candidate_ID": "REINVENT_013",
+    "InChIKey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)NC[C@H]1CCCN1C(=O)C1CC1",
+    "vina_affinity_kcal_mol": -13.05041,
+    "cnnscore": 0.916803956,
+    "cnnaffinity_kcal_mol": 8.160487175,
+    "dock_seed": "5100",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_000.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_000.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+      "raw_pose_inchikeys": [
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+        "MHCPPQJOWQOWRX-RNDOAVKQSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "R",
+        "11": "S",
+        "14": "R",
+        "16": "S",
+        "19": "S",
+        "33": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "MHCPPQJOWQOWRX-RNDOAVKQSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S",
+            "33": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_000.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_000.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_000.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5100",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-13.05041",
+      "CNNscore": "0.9168039560",
+      "CNNaffinity": "8.1604871750",
+      "CNN_VS": "7.4815669060",
+      "CNNaffinity_variance": "0.2695469558"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_000.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_000.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_000.stderr.txt"
+    }
+  },
+  {
+    "index": 1,
+    "status": "ok",
+    "candidate_ID": "REINVENT_003",
+    "InChIKey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+    "canonical_smiles": "C[C@]12CC[C@@H]3[C@H](CCC4=CC(=O)C=C[C@]43C)[C@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCCc1ccc(O)cc1",
+    "vina_affinity_kcal_mol": -11.73041,
+    "cnnscore": 0.8854555488,
+    "cnnaffinity_kcal_mol": 7.9317803383,
+    "dock_seed": "5101",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_001.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_001.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+      "raw_pose_inchikeys": [
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+        "QWAUDBBYXZUJEF-LSFQRWECSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "4": "R",
+        "5": "S",
+        "14": "R",
+        "16": "R",
+        "19": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "QWAUDBBYXZUJEF-LSFQRWECSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_001.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_001.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_001.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5101",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.73041",
+      "CNNscore": "0.8854555488",
+      "CNNaffinity": "7.9317803383",
+      "CNN_VS": "7.0232391357",
+      "CNNaffinity_variance": "0.2951257229"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_001.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_001.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_001.stderr.txt"
+    }
+  },
+  {
+    "index": 2,
+    "status": "ok",
+    "candidate_ID": "REINVENT_014",
+    "InChIKey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+    "canonical_smiles": "C[C@]12CC[C@H]3[C@H](CCC4=CC(=O)CC[C@]43C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)NCc1ccc(C(=O)O)cc1",
+    "vina_affinity_kcal_mol": -12.13848,
+    "cnnscore": 0.8044945598,
+    "cnnaffinity_kcal_mol": 7.6731991768,
+    "dock_seed": "5102",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_002.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_002.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+      "raw_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+        "AYYDQAXFDKMKKS-UFAVGQOXSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "4": "S",
+        "5": "S",
+        "14": "S",
+        "16": "R",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "AYYDQAXFDKMKKS-UFAVGQOXSA-N",
+          "cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "S",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_002.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_002.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_002.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5102",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-12.13848",
+      "CNNscore": "0.8044945598",
+      "CNNaffinity": "7.6731991768",
+      "CNN_VS": "6.1730470657",
+      "CNNaffinity_variance": "0.1187699661"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_002.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_002.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_002.stderr.txt"
+    }
+  },
+  {
+    "index": 3,
+    "status": "ok",
+    "candidate_ID": "REINVENT_006",
+    "InChIKey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@H]1[C@H]2CC[C@]2(C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)NCc1ccc(C(=O)O)cc1",
+    "vina_affinity_kcal_mol": -11.7003,
+    "cnnscore": 0.8217386007,
+    "cnnaffinity_kcal_mol": 7.965321064,
+    "dock_seed": "5103",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_003.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_003.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+      "raw_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N",
+        "AYYDQAXFDKMKKS-INCQTQEESA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "S",
+        "11": "R",
+        "14": "R",
+        "16": "S",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "AYYDQAXFDKMKKS-INCQTQEESA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_003.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_003.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_003.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5103",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.70030",
+      "CNNscore": "0.8217386007",
+      "CNNaffinity": "7.9653210640",
+      "CNN_VS": "6.5454115868",
+      "CNNaffinity_variance": "0.1142248511"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_003.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_003.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_003.stderr.txt"
+    }
+  },
+  {
+    "index": 4,
+    "status": "ok",
+    "candidate_ID": "REINVENT_008",
+    "InChIKey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+    "canonical_smiles": "C[C@]12CC[C@@H]3[C@H](CCC4=CC(=O)CC[C@]43C)[C@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCc1ccc(C(=O)O)cc1",
+    "vina_affinity_kcal_mol": -11.74664,
+    "cnnscore": 0.8726727366,
+    "cnnaffinity_kcal_mol": 7.9889130592,
+    "dock_seed": "5104",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_004.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_004.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+      "raw_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+        "AYYDQAXFDKMKKS-RLWYSSEZSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "4": "R",
+        "5": "S",
+        "14": "S",
+        "16": "R",
+        "19": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "AYYDQAXFDKMKKS-RLWYSSEZSA-N",
+          "cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "4": "R",
+            "5": "S",
+            "14": "S",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_004.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_004.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_004.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5104",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.74664",
+      "CNNscore": "0.8726727366",
+      "CNNaffinity": "7.9889130592",
+      "CNN_VS": "6.9717063904",
+      "CNNaffinity_variance": "0.0757272020"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_004.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_004.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_004.stderr.txt"
+    }
+  },
+  {
+    "index": 5,
+    "status": "ok",
+    "candidate_ID": "REINVENT_016",
+    "InChIKey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCc1ccc(C(=O)O)cc1",
+    "vina_affinity_kcal_mol": -12.36896,
+    "cnnscore": 0.8612288833,
+    "cnnaffinity_kcal_mol": 8.0879621506,
+    "dock_seed": "5105",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_005.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_005.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+      "raw_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+        "AYYDQAXFDKMKKS-LAMYZMNWSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "R",
+        "11": "S",
+        "14": "R",
+        "16": "S",
+        "19": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "AYYDQAXFDKMKKS-LAMYZMNWSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_005.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_005.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_005.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5105",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-12.36896",
+      "CNNscore": "0.8612288833",
+      "CNNaffinity": "8.0879621506",
+      "CNN_VS": "6.9655866623",
+      "CNNaffinity_variance": "0.1639821231"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_005.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_005.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_005.stderr.txt"
+    }
+  },
+  {
+    "index": 6,
+    "status": "ok",
+    "candidate_ID": "REINVENT_010",
+    "InChIKey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+    "canonical_smiles": "C[C@]12CCC(=O)C=C1CC[C@H]1[C@H]2CC[C@]2(C)[C@@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCC1(O)CCCCC1",
+    "vina_affinity_kcal_mol": -11.57889,
+    "cnnscore": 0.8659468889,
+    "cnnaffinity_kcal_mol": 7.7210822105,
+    "dock_seed": "5106",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_006.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_006.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+      "raw_pose_inchikeys": [
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N",
+        "HXCGANKUKQVKMN-MEPVACBNSA-N"
+      ],
+      "source_cip": {
+        "1": "R",
+        "10": "S",
+        "11": "R",
+        "14": "R",
+        "16": "R",
+        "19": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "HXCGANKUKQVKMN-MEPVACBNSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_006.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_006.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_006.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5106",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.57889",
+      "CNNscore": "0.8659468889",
+      "CNNaffinity": "7.7210822105",
+      "CNN_VS": "6.6860470772",
+      "CNNaffinity_variance": "0.1248481572"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_006.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_006.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_006.stderr.txt"
+    }
+  },
+  {
+    "index": 7,
+    "status": "ok",
+    "candidate_ID": "REINVENT_011",
+    "InChIKey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+    "canonical_smiles": "C[C@]12CCC(=O)C=C1CC[C@H]1[C@H]2CC[C@]2(C)[C@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCC1CCOCC1",
+    "vina_affinity_kcal_mol": -11.63672,
+    "cnnscore": 0.878775835,
+    "cnnaffinity_kcal_mol": 7.7177071571,
+    "dock_seed": "5107",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_007.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_007.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+      "raw_pose_inchikeys": [
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N",
+        "TUEGFGQMISYVQG-CUGTYEMISA-N"
+      ],
+      "source_cip": {
+        "1": "R",
+        "10": "S",
+        "11": "R",
+        "14": "R",
+        "16": "S",
+        "19": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "TUEGFGQMISYVQG-CUGTYEMISA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_007.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_007.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_007.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5107",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.63672",
+      "CNNscore": "0.8787758350",
+      "CNNaffinity": "7.7177071571",
+      "CNN_VS": "6.7821345329",
+      "CNNaffinity_variance": "0.1142641678"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_007.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_007.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_007.stderr.txt"
+    }
+  },
+  {
+    "index": 8,
+    "status": "ok",
+    "candidate_ID": "REINVENT_017",
+    "InChIKey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)NCc1cccs1",
+    "vina_affinity_kcal_mol": -12.08875,
+    "cnnscore": 0.8901467323,
+    "cnnaffinity_kcal_mol": 7.8219723701,
+    "dock_seed": "5108",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_008.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_008.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+      "raw_pose_inchikeys": [
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+        "JGBYRUFEBLZCBP-XHMKHXMMSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "R",
+        "11": "S",
+        "14": "R",
+        "16": "S",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "JGBYRUFEBLZCBP-XHMKHXMMSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_008.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_008.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_008.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5108",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-12.08875",
+      "CNNscore": "0.8901467323",
+      "CNNaffinity": "7.8219723701",
+      "CNN_VS": "6.9627032280",
+      "CNNaffinity_variance": "0.2194796354"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_008.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_008.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_008.stderr.txt"
+    }
+  },
+  {
+    "index": 9,
+    "status": "ok",
+    "candidate_ID": "REINVENT_012",
+    "InChIKey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+    "canonical_smiles": "C/C(=C\\c1ccccc1)CNC(=O)CCC(=O)OCC(=O)[C@]1(O)CC[C@@H]2[C@@H]3CCC4=CC(=O)CC[C@@]4(C)[C@@H]3CC[C@]21C",
+    "vina_affinity_kcal_mol": -12.61119,
+    "cnnscore": 0.8926119208,
+    "cnnaffinity_kcal_mol": 8.0697526932,
+    "dock_seed": "5109",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_009.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_009.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+      "raw_pose_inchikeys": [
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+        "WSIZLFMTKOVRMC-LLNGGJAOSA-N"
+      ],
+      "source_cip": {
+        "21": "S",
+        "25": "R",
+        "26": "R",
+        "35": "S",
+        "37": "R",
+        "40": "R"
+      },
+      "source_stereo_bonds": {
+        "1": "STEREOE"
+      },
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "WSIZLFMTKOVRMC-LLNGGJAOSA-N",
+          "cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "coordinate_cip": {
+            "21": "S",
+            "25": "R",
+            "26": "R",
+            "35": "S",
+            "37": "R",
+            "40": "R"
+          },
+          "coordinate_stereo_bonds": {
+            "1": "STEREOE"
+          },
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_009.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_009.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_009.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5109",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-12.61119",
+      "CNNscore": "0.8926119208",
+      "CNNaffinity": "8.0697526932",
+      "CNN_VS": "7.2031574249",
+      "CNNaffinity_variance": "0.4077560008"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_009.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_009.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_009.stderr.txt"
+    }
+  },
+  {
+    "index": 10,
+    "status": "ok",
+    "candidate_ID": "REINVENT_020",
+    "InChIKey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+    "canonical_smiles": "Cc1cccc(C)c1NC(=O)CCC(=O)OCC(=O)[C@]1(O)CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@]4(C)[C@@H]3CC[C@]21C",
+    "vina_affinity_kcal_mol": -11.88017,
+    "cnnscore": 0.7332137823,
+    "cnnaffinity_kcal_mol": 7.6887116432,
+    "dock_seed": "5110",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_010.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_010.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+      "raw_pose_inchikeys": [
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+        "FGYCRFUZGXQRHB-HBTHVEHRSA-N"
+      ],
+      "source_cip": {
+        "19": "S",
+        "23": "S",
+        "24": "R",
+        "33": "R",
+        "35": "R",
+        "38": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "FGYCRFUZGXQRHB-HBTHVEHRSA-N",
+          "cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "19": "S",
+            "23": "S",
+            "24": "R",
+            "33": "R",
+            "35": "R",
+            "38": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_010.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_010.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_010.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5110",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.88017",
+      "CNNscore": "0.7332137823",
+      "CNNaffinity": "7.6887116432",
+      "CNN_VS": "5.6374692917",
+      "CNNaffinity_variance": "0.1610886455"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_010.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_010.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_010.stderr.txt"
+    }
+  },
+  {
+    "index": 11,
+    "status": "ok",
+    "candidate_ID": "REINVENT_025",
+    "InChIKey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+    "canonical_smiles": "COc1ccc(OC(=O)CCC(=O)OCC(=O)[C@@]2(O)CC[C@@H]3[C@H]4CCC5=CC(=O)CC[C@@]5(C)[C@@H]4CC[C@]32C)cc1",
+    "vina_affinity_kcal_mol": -10.65388,
+    "cnnscore": 0.8939182162,
+    "cnnaffinity_kcal_mol": 7.7301917076,
+    "dock_seed": "5111",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_011.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_011.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+      "raw_pose_inchikeys": [
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+        "IADQKCXCPTVVLG-NFFOQMRRSA-N"
+      ],
+      "source_cip": {
+        "17": "R",
+        "21": "R",
+        "22": "S",
+        "31": "S",
+        "33": "R",
+        "36": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "IADQKCXCPTVVLG-NFFOQMRRSA-N",
+          "cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "R",
+            "21": "R",
+            "22": "S",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_011.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_011.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_011.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5111",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-10.65388",
+      "CNNscore": "0.8939182162",
+      "CNNaffinity": "7.7301917076",
+      "CNN_VS": "6.9101591110",
+      "CNNaffinity_variance": "0.0351249315"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_011.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_011.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_011.stderr.txt"
+    }
+  },
+  {
+    "index": 12,
+    "status": "ok",
+    "candidate_ID": "REINVENT_007",
+    "InChIKey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+    "canonical_smiles": "CN1CCC(CNC(=O)CCC(=O)OCC(=O)[C@]2(O)CC[C@@H]3[C@@H]4CCC5=CC(=O)CC[C@@]5(C)[C@@H]4CC[C@]32C)CC1",
+    "vina_affinity_kcal_mol": -9.9982,
+    "cnnscore": 0.8368369937,
+    "cnnaffinity_kcal_mol": 7.8277440071,
+    "dock_seed": "5112",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_012.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_012.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+      "raw_pose_inchikeys": [
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+        "RTJKUTSDULQLFA-JCJKWIDOSA-N"
+      ],
+      "source_cip": {
+        "17": "S",
+        "21": "R",
+        "22": "R",
+        "31": "S",
+        "33": "R",
+        "36": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "RTJKUTSDULQLFA-JCJKWIDOSA-N",
+          "cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "17": "S",
+            "21": "R",
+            "22": "R",
+            "31": "S",
+            "33": "R",
+            "36": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_012.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_012.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_012.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5112",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-9.99820",
+      "CNNscore": "0.8368369937",
+      "CNNaffinity": "7.8277440071",
+      "CNN_VS": "6.5505456924",
+      "CNNaffinity_variance": "0.2761483490"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_012.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_012.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_012.stderr.txt"
+    }
+  },
+  {
+    "index": 13,
+    "status": "ok",
+    "candidate_ID": "REINVENT_024",
+    "InChIKey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+    "canonical_smiles": "C[C@]12C[C@@H](O)[C@H]3[C@@H](CCC4=CC(=O)CC[C@]43C)[C@@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCc1ccsc1",
+    "vina_affinity_kcal_mol": -8.66591,
+    "cnnscore": 0.8649175167,
+    "cnnaffinity_kcal_mol": 7.5698847771,
+    "dock_seed": "5113",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_013.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_013.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+      "raw_pose_inchikeys": [
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+        "QYWWRNWFNPUSRB-DSEHJZOZSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "3": "R",
+        "5": "S",
+        "6": "S",
+        "15": "S",
+        "17": "S",
+        "20": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "QYWWRNWFNPUSRB-DSEHJZOZSA-N",
+          "cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "3": "R",
+            "5": "S",
+            "6": "S",
+            "15": "S",
+            "17": "S",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_013.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_013.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_013.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5113",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-8.66591",
+      "CNNscore": "0.8649175167",
+      "CNNaffinity": "7.5698847771",
+      "CNN_VS": "6.5473260880",
+      "CNNaffinity_variance": "0.2103163451"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_013.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_013.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_013.stderr.txt"
+    }
+  },
+  {
+    "index": 14,
+    "status": "ok",
+    "candidate_ID": "REINVENT_026",
+    "InChIKey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+    "canonical_smiles": "C[C@]12CCC(=O)C=C1CC[C@@H]1[C@H]2CC[C@]2(C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)NCCc1ccc(OS(=O)(=O)O)cc1",
+    "vina_affinity_kcal_mol": -11.10249,
+    "cnnscore": 0.8535646796,
+    "cnnaffinity_kcal_mol": 8.0620956421,
+    "dock_seed": "5114",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_014.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_014.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+      "raw_pose_inchikeys": [
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N",
+        "SVNSTQPORDJDFU-XSGFEHSESA-N"
+      ],
+      "source_cip": {
+        "1": "R",
+        "10": "R",
+        "11": "R",
+        "14": "R",
+        "16": "S",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 4
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 4
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 4
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 4
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 4
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "SVNSTQPORDJDFU-XSGFEHSESA-N",
+          "cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "R",
+            "11": "R",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_014.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_014.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_014.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5114",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.10249",
+      "CNNscore": "0.8535646796",
+      "CNNaffinity": "8.0620956421",
+      "CNN_VS": "6.8815202713",
+      "CNNaffinity_variance": "0.1152455509"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_014.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_014.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_014.stderr.txt"
+    }
+  },
+  {
+    "index": 15,
+    "status": "ok",
+    "candidate_ID": "REINVENT_027",
+    "InChIKey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@H]1[C@H]2CC[C@]2(C)[C@@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)Nc1ccccc1Cl",
+    "vina_affinity_kcal_mol": -11.02737,
+    "cnnscore": 0.8132937551,
+    "cnnaffinity_kcal_mol": 7.7053437233,
+    "dock_seed": "5115",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_015.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_015.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+      "raw_pose_inchikeys": [
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N",
+        "PMITVDDXCLWOMO-DUECFFITSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "S",
+        "11": "R",
+        "14": "R",
+        "16": "R",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "PMITVDDXCLWOMO-DUECFFITSA-N",
+          "cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "S",
+            "11": "R",
+            "14": "R",
+            "16": "R",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_015.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_015.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_015.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5115",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.02737",
+      "CNNscore": "0.8132937551",
+      "CNNaffinity": "7.7053437233",
+      "CNN_VS": "6.2667078972",
+      "CNNaffinity_variance": "0.1968521327"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_015.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_015.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_015.stderr.txt"
+    }
+  },
+  {
+    "index": 16,
+    "status": "ok",
+    "candidate_ID": "REINVENT_023",
+    "InChIKey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)Nc1ccc(Cl)cc1C(=O)O",
+    "vina_affinity_kcal_mol": -8.3329,
+    "cnnscore": 0.681619823,
+    "cnnaffinity_kcal_mol": 7.2765631676,
+    "dock_seed": "5116",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_016.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_016.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+      "raw_pose_inchikeys": [
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+        "DJAVUWQVAQAISL-SHYQBGRZSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "R",
+        "11": "S",
+        "14": "R",
+        "16": "S",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "DJAVUWQVAQAISL-SHYQBGRZSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_016.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_016.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_016.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5116",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-8.33290",
+      "CNNscore": "0.6816198230",
+      "CNNaffinity": "7.2765631676",
+      "CNN_VS": "4.9598498344",
+      "CNNaffinity_variance": "0.3937825263"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_016.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_016.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_016.stderr.txt"
+    }
+  },
+  {
+    "index": 17,
+    "status": "ok",
+    "candidate_ID": "REINVENT_018",
+    "InChIKey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+    "canonical_smiles": "CC(C)(CNC(=O)CCC(=O)OCC(=O)[C@@]1(O)CC[C@@H]2[C@H]3CCC4=CC(=O)CC[C@@]4(C)[C@@H]3CC[C@]21C)C(=O)O",
+    "vina_affinity_kcal_mol": -10.80695,
+    "cnnscore": 0.925036788,
+    "cnnaffinity_kcal_mol": 7.7901883125,
+    "dock_seed": "5117",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_017.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_017.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+      "raw_pose_inchikeys": [
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+        "BLCWXVFGHJFUMM-KPHIFTEYSA-N"
+      ],
+      "source_cip": {
+        "15": "R",
+        "19": "R",
+        "20": "S",
+        "29": "S",
+        "31": "R",
+        "34": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "BLCWXVFGHJFUMM-KPHIFTEYSA-N",
+          "cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "15": "R",
+            "19": "R",
+            "20": "S",
+            "29": "S",
+            "31": "R",
+            "34": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_017.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_017.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_017.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5117",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-10.80695",
+      "CNNscore": "0.9250367880",
+      "CNNaffinity": "7.7901883125",
+      "CNN_VS": "7.2062106133",
+      "CNNaffinity_variance": "0.0619259924"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_017.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_017.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_017.stderr.txt"
+    }
+  },
+  {
+    "index": 18,
+    "status": "ok",
+    "candidate_ID": "REINVENT_028",
+    "InChIKey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+    "canonical_smiles": "C[C@]12CCC(=O)C=C1CC[C@@H]1[C@H]2[C@H](O)C[C@]2(C)[C@@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)NCc1cccs1",
+    "vina_affinity_kcal_mol": -10.25004,
+    "cnnscore": 0.8532613516,
+    "cnnaffinity_kcal_mol": 7.5887122154,
+    "dock_seed": "5118",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_018.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_018.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+      "raw_pose_inchikeys": [
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+        "SCUPMAUCQODUFY-AHNCAJPUSA-N"
+      ],
+      "source_cip": {
+        "1": "R",
+        "10": "S",
+        "11": "R",
+        "12": "R",
+        "15": "R",
+        "17": "R",
+        "20": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "SCUPMAUCQODUFY-AHNCAJPUSA-N",
+          "cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "R",
+            "10": "S",
+            "11": "R",
+            "12": "R",
+            "15": "R",
+            "17": "R",
+            "20": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_018.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_018.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_018.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5118",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-10.25004",
+      "CNNscore": "0.8532613516",
+      "CNNaffinity": "7.5887122154",
+      "CNN_VS": "6.4751548767",
+      "CNNaffinity_variance": "0.3109277189"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_018.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_018.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_018.stderr.txt"
+    }
+  },
+  {
+    "index": 19,
+    "status": "ok",
+    "candidate_ID": "REINVENT_022",
+    "InChIKey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@H]1CC[C@@]2(O)C(=O)COC(=O)CCC(=O)Nc1ccccc1[N+](=O)[O-]",
+    "vina_affinity_kcal_mol": -11.75744,
+    "cnnscore": 0.8827036023,
+    "cnnaffinity_kcal_mol": 7.9201450348,
+    "dock_seed": "5119",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_019.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_019.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+      "raw_pose_inchikeys": [
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N",
+        "YAPCMAJKORZEII-WPZQTLMHSA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "R",
+        "11": "S",
+        "14": "R",
+        "16": "S",
+        "19": "S"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 1
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "YAPCMAJKORZEII-WPZQTLMHSA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "S",
+            "14": "R",
+            "16": "S",
+            "19": "S"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_019.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_019.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_019.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5119",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.75744",
+      "CNNscore": "0.8827036023",
+      "CNNaffinity": "7.9201450348",
+      "CNN_VS": "6.9911403656",
+      "CNNaffinity_variance": "0.1306513846"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_019.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_019.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_019.stderr.txt"
+    }
+  },
+  {
+    "index": 20,
+    "status": "ok",
+    "candidate_ID": "REINVENT_015",
+    "InChIKey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+    "canonical_smiles": "C[C@@]12CCC(=O)C=C1CC[C@H]1[C@H]2[C@@H](O)C[C@]2(C)[C@@H]1CC[C@]2(O)C(=O)COC(=O)CCC(=O)NCc1ccccc1",
+    "vina_affinity_kcal_mol": -11.9569,
+    "cnnscore": 0.9463018775,
+    "cnnaffinity_kcal_mol": 7.9095153809,
+    "dock_seed": "5120",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_020.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_020.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+      "raw_pose_inchikeys": [
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+        "QRBCJDWJBDQTPW-IRMPCGGISA-N"
+      ],
+      "source_cip": {
+        "1": "S",
+        "10": "R",
+        "11": "R",
+        "12": "S",
+        "15": "R",
+        "17": "R",
+        "20": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "QRBCJDWJBDQTPW-IRMPCGGISA-N",
+          "cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "1": "S",
+            "10": "R",
+            "11": "R",
+            "12": "S",
+            "15": "R",
+            "17": "R",
+            "20": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_020.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_020.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_020.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5120",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-11.95690",
+      "CNNscore": "0.9463018775",
+      "CNNaffinity": "7.9095153809",
+      "CNN_VS": "7.4847893715",
+      "CNNaffinity_variance": "0.0727247968"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_020.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_020.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_020.stderr.txt"
+    }
+  },
+  {
+    "index": 21,
+    "status": "ok",
+    "candidate_ID": "REINVENT_030",
+    "InChIKey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+    "canonical_smiles": "COC(=O)CCc1ccc(C(=O)OCC(=O)[C@]2(O)CC[C@H]3[C@@H]4CCC5=CC(=O)CC[C@@]5(C)[C@H]4CC[C@]32C)cc1",
+    "vina_affinity_kcal_mol": -9.99541,
+    "cnnscore": 0.8648220301,
+    "cnnaffinity_kcal_mol": 7.8455734253,
+    "dock_seed": "5121",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "raw_pose_count": 5,
+    "elapsed_seconds": NaN,
+    "raw_pose_sdf": "runs\\20261216T133205207944Z\\poses_raw\\reinvent\\reinvent_021.sdf",
+    "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_021.sdf",
+    "pose_stereo": {
+      "status": "verified",
+      "source_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+      "raw_pose_inchikeys": [
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N"
+      ],
+      "verified_pose_inchikeys": [
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N",
+        "KFICSAOOGUDYOA-JBHLBACPSA-N"
+      ],
+      "source_cip": {
+        "16": "S",
+        "20": "S",
+        "21": "R",
+        "30": "S",
+        "32": "S",
+        "35": "R"
+      },
+      "source_stereo_bonds": {},
+      "raw_pose_key_matches": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "mode_results": [
+        {
+          "mode": 1,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 2,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 3,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 4,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        },
+        {
+          "mode": 5,
+          "status": "coordinates_match_source_stereo",
+          "raw_pose_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "stereo_atom_mappings_tested": 2
+        }
+      ],
+      "readback_results": [
+        {
+          "mode": 1,
+          "verified_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 2,
+          "verified_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 3,
+          "verified_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 4,
+          "verified_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        },
+        {
+          "mode": 5,
+          "verified_inchikey": "KFICSAOOGUDYOA-JBHLBACPSA-N",
+          "cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "stereo_bonds": {},
+          "coordinate_cip": {
+            "16": "S",
+            "20": "S",
+            "21": "R",
+            "30": "S",
+            "32": "S",
+            "35": "R"
+          },
+          "coordinate_stereo_bonds": {},
+          "status": "verified"
+        }
+      ],
+      "raw_pose_count": 5,
+      "verified_pose_count": 5,
+      "verified_pose_sdf": "runs\\20261216T133205207944Z\\poses_verified_finalized\\reinvent\\reinvent_021.sdf"
+    },
+    "command": [
+      "docker",
+      "exec",
+      "fxr_gnina_work",
+      "gnina",
+      "-r",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/receptor.pdbqt",
+      "-l",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/ligands/reinvent/reinvent_021.sdf",
+      "-o",
+      "/work/experiment/redocking_ex8/runs/20261216T133205207944Z/poses_raw/reinvent/reinvent_021.sdf",
+      "--center_x",
+      "11.313",
+      "--center_y",
+      "-14.166",
+      "--center_z",
+      "12.479",
+      "--size_x",
+      "20.0",
+      "--size_y",
+      "20.0",
+      "--size_z",
+      "20.0",
+      "--cpu",
+      "1",
+      "--seed",
+      "5121",
+      "--exhaustiveness",
+      "8",
+      "--num_modes",
+      "5",
+      "--cnn_scoring",
+      "rescore",
+      "--no_gpu"
+    ],
+    "gnina_properties": {
+      "minimizedAffinity": "-9.99541",
+      "CNNscore": "0.8648220301",
+      "CNNaffinity": "7.8455734253",
+      "CNN_VS": "6.7850246429",
+      "CNNaffinity_variance": "0.0678367242"
+    },
+    "log_files": {
+      "command": "logs\\20261216T133205207944Z\\reinvent\\reinvent_021.command.json",
+      "stdout": "logs\\20261216T133205207944Z\\reinvent\\reinvent_021.stdout.txt",
+      "stderr": "logs\\20261216T133205207944Z\\reinvent\\reinvent_021.stderr.txt"
+    }
+  }
+]

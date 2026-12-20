@@ -1,0 +1,61 @@
+{
+  "run_id": "20261216T133205207944Z",
+  "created_utc": "2026-12-16T13:34:48.632138+00:00",
+  "source_files": {
+    "main_candidates": {
+      "path": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\final_candidates_for_docking.csv",
+      "sha256": "59e6ce6dd463111e71270fdbef6f8701a75ea4b2048735563c8258217194888a"
+    },
+    "reinvent_candidates": {
+      "path": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\reinvent_admet_pass.csv",
+      "sha256": "5cb0790ca4f9bb7dc2c7a2845895ae619d2c69352a389fb0876962595f076faa"
+    },
+    "original_receptor": {
+      "path": "C:\\Users\\user\\Desktop\\20251272_deep_learning\\experiment\\gnina_work\\receptor.pdbqt",
+      "sha256": "a936b68d2282e5370615230ad3bf6e71fac91101da721091622688d178a7c1eb"
+    },
+    "copied_receptor": {
+      "path": "experiment\\redocking_ex8\\runs\\20261216T133205207944Z\\receptor.pdbqt",
+      "sha256": "a936b68d2282e5370615230ad3bf6e71fac91101da721091622688d178a7c1eb"
+    }
+  },
+  "rdkit_version": "2026.03.6",
+  "counts": {
+    "main_selected_original": 200,
+    "main_strict_eligible": 142,
+    "main_excluded_unresolved_stereo": 58,
+    "reinvent_selected_original": 30,
+    "reinvent_strict_eligible": 22,
+    "reinvent_excluded_unresolved_stereo": 8,
+    "stereo_verified_prepared": 164
+  },
+  "gnina": {
+    "container": "fxr_gnina_work",
+    "image": "gnina/gnina:v1.3.3",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "workers": 14,
+    "cpu_per_job": 1,
+    "center": [
+      11.313,
+      -14.166,
+      12.479
+    ],
+    "box": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "gpu": false,
+    "cache_reuse": false,
+    "main_dock_seed_base": 9000,
+    "reinvent_dock_seed_base": 5100
+  },
+  "runtime": {
+    "container": "fxr_gnina_work",
+    "image": "gnina/gnina:v1.3.3",
+    "version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+    "mount_source": "C:\\Users\\user\\Desktop\\20251272_deep_learning",
+    "mount_destination": "/work"
+  }
+}

@@ -1,0 +1,231 @@
+﻿set,candidate_ID,InChIKey,source_stereo_status,strict_exact_key_eligible,unresolved_inchi_layers,unassigned_potential_cip_atom_indices,unassigned_potential_stereo,reason
+main,1113935,YWFMHFBFSKQAMK-VQHVLOKHSA-N,fully_specified,True,[],[],[],
+main,CHEMBL451633,IXIGRKFDMBWCOA-UHFFFAOYSA-N,source_stereo_undefined,False,[],[8],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,191285,JNMJRVOWJVRALJ-MXCDKWNYSA-N,fully_specified,True,[],[],[],
+main,105764,CNOMDEXAFZBSGL-ZQIDOJFDSA-N,fully_specified,True,[],[],[],
+main,1116765,NSCSPGLXFSPKCQ-CMDGGOBGSA-N,source_stereo_undefined,False,[],[7],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 7, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,751142,CIMLWONNDDFZSY-RUCHFCQVSA-N,fully_specified,True,[],[],[],
+main,322709,VQYUGPLGNMAPPK-QMCVQRASSA-N,fully_specified,True,[],[],[],
+main,923012,CIMLWONNDDFZSY-SETGKUPOSA-N,fully_specified,True,[],[],[],
+main,CHEMBL466399,YOGAMLRQMJSVCJ-UHFFFAOYSA-N,source_stereo_undefined,False,[],[9],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 9, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,606361,NBKXNUWCFMZFMM-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1001742,HLRKOCABFMOVFS-HUUCEWRRSA-N,fully_specified,True,[],[],[],
+main,1112880,NKKNXGRSBVQXTN-AATRIKPKSA-N,fully_specified,True,[],[],[],
+main,624904,GMXSGLCDVHHWIB-UHFFFAOYSA-N,source_stereo_undefined,False,[],[6],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1985226,GBPPARBNOIMUAG-ASOAYHERSA-N,fully_specified,True,[],[],[],
+main,715568,CPWQPDILTSXIIH-XSXMIYRXSA-N,fully_specified,True,[],[],[],
+main,142376,NKZJPBULDRVZRO-LPCRVDRASA-N,source_stereo_undefined,False,"[""t20?,21?,24-,25+,26+,31+,32+,33+""]",[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 33, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 36, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL2312568,VVGQXMCHKFOTKZ-MRVPVSSYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL486572,VVGQXMCHKFOTKZ-UHFFFAOYSA-N,source_stereo_undefined,False,[],[1],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 1, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1496609|4342834,JYJXTPGONVMPHK-UHFFFAOYSA-N,source_stereo_undefined,False,[],[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 12, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 14, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,614516,CPZRKTMCYSRJPH-UHFFFAOYSA-N,source_stereo_undefined,False,[],[8],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,951466,VRODXDARYHBZFH-RGIVZKHGSA-N,fully_specified,True,[],[],[],
+main,630508,AYYDQAXFDKMKKS-OWPKHJTHSA-N,source_stereo_undefined,False,"[""t24?,25?,26?,31-,32-,33-""]","[10, 11, 16]","[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 11, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 16, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,88788,JOZKFWLRHCDGJA-NSHDSACASA-N,fully_specified,True,[],[],[],
+main,36754,JOZKFWLRHCDGJA-LLVKDONJSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3186967,NCHJIJCRXQRDGU-UHFFFAOYSA-N,source_stereo_undefined,False,[],[5],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 5, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1222739,DGRVDZCXFMKFFZ-URZJAHPPSA-N,source_stereo_undefined,False,"[""t12?,13?,14?,15-,18?""]",[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 12, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 14, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 16, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 18, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL479622,XYOJAHNPJDEZIR-UHFFFAOYSA-N,source_stereo_undefined,False,[],[1],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 1, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL480798,ORSVTYNHTMXGMV-UHFFFAOYSA-N,source_stereo_undefined,False,[],[8],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL468903,CAJBPFPCEFVOJE-UHFFFAOYSA-N,source_stereo_undefined,False,[],[1],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 1, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,810287|4582587,XFPXWDJICXBWRU-NSHDSACASA-N,fully_specified,True,[],[],[],
+main,54621,XGGPQUVMPUGUIC-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL42013|4759,MLFHJEHSLIIPHL-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,896410|2035304,XFPXWDJICXBWRU-LLVKDONJSA-N,fully_specified,True,[],[],[],
+main,CHEMBL5081091,SCJBHKYDEDJGCD-UHFFFAOYSA-N,source_stereo_undefined,False,[],[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 9, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 11, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 13, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 15, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,86869,VFTGLSWXJMRZNB-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,101763,POPNTVRHTZDEBW-GFCCVEGCSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3442871,XSWJINGVEUKSRT-RCCFBDPRSA-N,fully_specified,True,[],[],[],
+main,4740,XAOGXQMKWQFZEM-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3189076|71111,XINCECQTMHSORG-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1147273,ZIYFKCKKVCVIPA-WAYWQWQTSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3185956,POPNTVRHTZDEBW-UHFFFAOYSA-N,source_stereo_undefined,False,[],[7],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 7, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1113867,FJSAPNCMWOBDPZ-NSIKDUERSA-N,source_stereo_undefined,False,[],[4],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL3553272|CHEMBL3499999,WEOYGRXWWHIMBE-UHFFFAOYSA-N,source_stereo_undefined,False,[],[6],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,78846,VGIRHYHLQKDEPP-SECBINFHSA-N,fully_specified,True,[],[],[],
+main,848492,MUWVOJFQSLOCKT-DQIJQRSUSA-N,fully_specified,True,[],[],[],
+main,1115123,ZARFDQHJMNVNLE-UITAMQMPSA-N,fully_specified,True,[],[],[],
+main,CHEMBL1998347,ROFSWVDUYGCIAG-UHFFFAOYSA-N,source_stereo_undefined,False,[],[7],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 7, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1140126,DKCXCURAMROADU-ALCCZGGFSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3138716|94297,WNXJCQNXNOOMDJ-LLVKDONJSA-N,fully_specified,True,[],[],[],
+main,611565,VMHWVDZUYLYJAJ-UHFFFAOYSA-N,source_stereo_undefined,False,[],[9],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 9, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL4127113,XWOWMUVAMQZQNM-UHFFFAOYSA-N,source_stereo_undefined,False,[],"[12, 17]","[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 12, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 17, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1148315,JMXCLEFVXYXEQH-PLNGDYQASA-N,fully_specified,True,[],[],[],
+main,257312,MQINJQQQYMLUOF-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,584997,AXDICNFRLXYFCS-QLHWVNKCSA-N,source_stereo_undefined,False,"[""t13-,15?""]",[11],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 11, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1148185,WGBFUAXUABTOMO-IVNSTMFVSA-N,fully_specified,True,[],[],[],
+main,760902,JZIARAQCPRDGAC-AWEZNQCLSA-N,fully_specified,True,[],[],[],
+main,625737,LBKWGGFVEDOVEP-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,41845,MPAGVACEWQNVQO-LURJTMIESA-N,fully_specified,True,[],[],[],
+main,CHEMBL3185164,JZIARAQCPRDGAC-UHFFFAOYSA-N,source_stereo_undefined,False,[],[2],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 2, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1143690,WGBFUAXUABTOMO-LPSKSUNQSA-N,fully_specified,True,[],[],[],
+main,49578,GCXHTVAWZRIFAV-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1113547,MNSWPRRRHUHTHI-YIXHJXPBSA-N,source_stereo_undefined,False,[],[3],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 3, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1114679,OGJYXQFXLSCKTP-LCYFTJDESA-N,fully_specified,True,[],[],[],
+main,CHEMBL3185404|670064,PIQXMYAEJSMANF-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,429912,STHVPZIVPGVRFV-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,589155,KHCGLDOOFYZQKU-UHFFFAOYSA-N,source_stereo_undefined,False,[],[6],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL102456,MJICVLXHARHIMP-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL1369384|1110549,HIGQPQRQIQDZMP-DHZHZOJOSA-N,fully_specified,True,[],[],[],
+main,CHEMBL42669,DMCJSLBCXSILRH-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL74899,HRFOXRCMHSXKIK-FMIVXFBMSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4551908,JGQUVIHCJUASJE-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1112704,OGJYXQFXLSCKTP-UKTHLTGXSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3501500|CHEMBL3555931,BVNJCJNSCHUKGS-UHFFFAOYSA-N,source_stereo_undefined,False,[],[14],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 14, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL4587805,LTJOEMDFQDIVGL-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1147616,IOWSUZZEPMULFR-ARJAWSKDSA-N,fully_specified,True,[],[],[],
+main,578848,OBNXFUAUNSQGAC-CDJLEZMLSA-N,source_stereo_undefined,False,"[""t13-,15?""]",[10],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,738213,BDTJNBVLLRMSAI-YAEJEKNGSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4984169,TZRNYKDNJLIXPA-OAHLLOKOSA-N,fully_specified,True,[],[],[],
+main,625580,TZNJKOLXWHXDAF-VIFPVBQESA-N,fully_specified,True,[],[],[],
+main,CHEMBL2086992,FNLLRTASEDPPNF-UHFFFAOYSA-N,source_stereo_undefined,False,[],[2],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 2, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1144671,FDTUGELDGDOWGB-KYJCARRESA-N,fully_specified,True,[],[],[],
+main,1088752,YARHPYLJZOUSGU-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3440876,OJFZMIQTORDVSA-LZLYRXPVSA-N,fully_specified,True,[],[],[],
+main,CHEMBL2332210,DJVLAACQKVGQRM-JTQLQIEISA-N,fully_specified,True,[],[],[],
+main,CHEMBL2332209,DJVLAACQKVGQRM-RYKPNYTHSA-N,fully_specified,True,[],[],[],
+main,609350,VIQXICKUKPVFRK-UHFFFAOYSA-N,source_stereo_undefined,False,[],[3],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 3, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL2086997,KOXANZIRFBDRPS-UHFFFAOYSA-N,source_stereo_undefined,False,[],[2],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 2, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,100427,CMGWKXJFWHUGDD-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL2086986,IACWDLHSJCOUGC-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,244535,MHAOGLXADUGTJY-PWSUYJOCSA-N,fully_specified,True,[],[],[],
+main,CHEMBL1828922,OXESPDVNDCCXLE-ACCUITESSA-N,source_stereo_undefined,False,[],[12],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 12, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL3188283,DGKXDLCVQSQVBC-UHFFFAOYSA-N,source_stereo_undefined,False,[],[6],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,963842,MHAOGLXADUGTJY-CMPLNLGQSA-N,fully_specified,True,[],[],[],
+main,704227,QKMOBSUDXQCKPG-UHFFFAOYSA-N,source_stereo_undefined,False,[],[8],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,54588,DBGLRAHCYJTYEH-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1033695,UNEAEGWIVFZPFI-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4558913,WSRPMPDTBIYPOF-UHFFFAOYSA-N,source_stereo_undefined,False,[],[],"[{""type"": ""Bond_Double"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,590343,XHRGPLDMNNGHCX-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,967521,OZYMABBRNUUXQX-KHOGVTMDSA-N,fully_specified,True,[],[],[],
+main,1116810,BOALWZNGHWYCRG-FPLPWBNLSA-N,fully_specified,True,[],[],[],
+main,CHEMBL250415,QEBWFKHQSLXUSK-YTXTXJHMSA-N,fully_specified,True,[],[],[],
+main,278852,FNOWVXUGKSLBON-UHFFFAOYSA-N,source_stereo_undefined,False,[],[5],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 5, ""specified"": ""Unspecified""}, {""type"": ""Bond_Double"", ""centered_on"": 2, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,83300,UBLAMKHIFZBBSS-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL322219,FEZZCRZULGCGJC-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,965976,QSJFUJOBLOPMJZ-YEQVNJDRSA-N,fully_specified,True,[],[],[],
+main,37655,QNBDJTKBKITRJI-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,125488,FCXZBWSIAGGPCB-YFKPBYRVSA-N,fully_specified,True,[],[],[],
+main,557443,HQLKZWRSOHTERR-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1120000,KSQWSSKTPMUSIV-SREVYHEPSA-N,fully_specified,True,[],[],[],
+main,77890,DGEMPTLPTFNEHJ-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,64567,JIRUNGNWQRCSRR-UHFFFAOYSA-N,source_stereo_undefined,False,[],"[2, 10]","[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 2, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,753304,YXNVQGOUNCUZKH-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3501301|CHEMBL3558049,VNXMGHMKUQUQND-BFHYXJOUSA-N,fully_specified,True,[],[],[],
+main,1116368,WWZCBOHSNDHUER-PLNGDYQASA-N,source_stereo_undefined,False,[],[5],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 5, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1871010,WDQMWEYDKDCEHT-UHFFFAOYSA-N,source_stereo_undefined,False,[],[7],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 7, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,39952156,NMZBDDOBSIZYCI-MRVPVSSYSA-N,fully_specified,True,[],[],[],
+main,39952155,NMZBDDOBSIZYCI-QMMMGPOBSA-N,fully_specified,True,[],[],[],
+main,1115031,NBYQSRDPBAVRDT-PLNGDYQASA-N,fully_specified,True,[],[],[],
+main,CHEMBL1880924,RTGLJCSUKOLTEM-UHFFFAOYSA-N,source_stereo_undefined,False,[],[4],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,665055,DXYBMKOHVHUXNV-UHFFFAOYSA-N,source_stereo_undefined,False,[],[2],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 2, ""specified"": ""Unspecified""}, {""type"": ""Bond_Double"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL544822|CHEMBL1193420,KMEGUGJMOGFRAA-UHFFFAOYSA-N,source_stereo_undefined,False,[],[5],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 5, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL3183434,VDYWHVQKENANGY-UHFFFAOYSA-N,source_stereo_undefined,False,[],[8],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL4513840,KKXCJOOZJZFBHY-HZGVNTEJSA-N,fully_specified,True,[],[],[],
+main,244103,HPBLXFPAJRUZKY-ZDUSSCGKSA-N,fully_specified,True,[],[],[],
+main,572482,MJGSLNIPTRPYJV-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1019969,FZEIEVXJHPNQEY-AVJMSMJCSA-N,fully_specified,True,[],[],[],
+main,CHEMBL309239,HJQZEQINYZFGEK-YRNVUSSQSA-N,source_stereo_undefined,False,[],[8],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 8, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL3185717,BRQMAAFGEXNUOL-UHFFFAOYSA-N,source_stereo_undefined,False,[],[4],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,775290,BCLOAPWHACMPQO-JTQLQIEISA-N,fully_specified,True,[],[],[],
+main,1154105,DFRXMRZQBMFKMI-PLNGDYQASA-N,fully_specified,True,[],[],[],
+main,CHEMBL1979268,NUYQETDDWDLSRQ-VOTSOKGWSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4918770,UXOHISHYOPYTDX-SNVBAGLBSA-N,fully_specified,True,[],[],[],
+main,487223,RJEMGCZWMVXCNC-AMKQFNALSA-N,fully_specified,True,[],[],[],
+main,614507,YCHLQQVZMIQEAC-UHFFFAOYSA-N,source_stereo_undefined,False,[],[10],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1117770,LGTLDEUQCOJGFP-AATRIKPKSA-N,fully_specified,True,[],[],[],
+main,952995,TXJXQVRSITVNSI-PMDBQALLSA-N,fully_specified,True,[],[],[],
+main,CHEMBL2086998,OZDFMZUKOBBNHM-UHFFFAOYSA-N,source_stereo_undefined,False,[],[4],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1114658,AIQLNKITFBJPFO-WAYWQWQTSA-N,fully_specified,True,[],[],[],
+main,1114541,AAUVMWXXRMULTG-LCYFTJDESA-N,fully_specified,True,[],[],[],
+main,1118241,LWYSNOFRZXMWJC-WAYWQWQTSA-N,fully_specified,True,[],[],[],
+main,1107021,QLFSGYMLVZGFJT-UHFFFAOYSA-N,source_stereo_undefined,False,[],[5],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 5, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1116595,GCIRJCKOUVCUBZ-MQEUWQHPSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3187600,CVYBRMSQMLJGOI-UHFFFAOYSA-N,source_stereo_undefined,False,[],[],"[{""type"": ""Bond_Double"", ""centered_on"": 1, ""specified"": ""Unspecified""}, {""type"": ""Bond_Double"", ""centered_on"": 3, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,2046406,RLGPVWMQXJXBGR-CYBMUJFWSA-N,fully_specified,True,[],[],[],
+main,624701,GSJSVAFGVJLTNQ-UHFFFAOYSA-N,source_stereo_undefined,False,[],[3],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 3, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL5008127,GCULLLYAZIWGHZ-INIZCTEOSA-N,fully_specified,True,[],[],[],
+main,81561,DTJLMFONYDSQIM-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1114781,BYCHQEILESTMQU-XFXZXTDPSA-N,fully_specified,True,[],[],[],
+main,99404,RGNQVGNJWXDASR-UHFFFAOYSA-N,source_stereo_undefined,False,[],[7],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 7, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,138672327,BMWQJFMEYZGKPB-GFCCVEGCSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4297394|940845,GASDVTHQNCFANM-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL5013803,WJRWOGYSPWJTFY-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1571095,RLGPVWMQXJXBGR-ZDUSSCGKSA-N,fully_specified,True,[],[],[],
+main,1111043,RUZPYFCFWHFTJY-DEQVHDEQSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4568520,LCINTJWPAXBGQW-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1089481,LFWITSASBXUHEX-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1141074,JNPWTVLSKZYLEK-SNAWJCMRSA-N,fully_specified,True,[],[],[],
+main,1112645,BYCHQEILESTMQU-FMIVXFBMSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3039762,CONMNFZLRNYHIQ-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1117766,WAZKUHYKUCORDK-SUTBWYPISA-N,fully_specified,True,[],[],[],
+main,524021,WALKHMMZHKTXBE-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3183335|121624,OMVSWZDEEGIJJI-UHFFFAOYSA-N,source_stereo_undefined,False,[],[10],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1032781,FFZSUDLXHLWPMI-UHFFFAOYSA-N,source_stereo_undefined,False,[],[],"[{""type"": ""Bond_Double"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL3492440,RFMXPNHESMMEEB-UHFFFAOYSA-N,source_stereo_undefined,False,[],[6],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1422213,CVPROZKMXFXJMH-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL4538379,SIAVRPYEFWDYOR-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,484578,PQCBJDJGQTVMJG-LVCMSMNDSA-N,fully_specified,True,[],[],[],
+main,CHEMBL349106,HJRHYEDXNIFZSI-MRVPVSSYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL2229479,WCGLYLQIMDKIJX-JKIFEVAISA-N,fully_specified,True,[],[],[],
+main,1031876,HUXQMCFHKGATCP-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL1581032,XCWPXUNHSPOFGV-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,877050,YCURDTPXHPXCKH-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,791916,JGSOKMZFTIETOS-BJPMOSCESA-N,fully_specified,True,[],[],[],
+main,CHEMBL1890774|757363,FWZUNOYOVVKUNF-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1117610,LKNXTZXOBHAYSR-PLNGDYQASA-N,fully_specified,True,[],[],[],
+main,88094,WOYWLLHHWAMFCB-JTQLQIEISA-N,fully_specified,True,[],[],[],
+main,CHEMBL4549114,CKIKIYWAVXNANN-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,295176,GYQYQZAGFHPROD-UHFFFAOYSA-N,source_stereo_undefined,False,[],[6],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 6, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1117142,KRCQDQXKPOKJOE-GCTHIBTKSA-N,fully_specified,True,[],[],[],
+main,36898,MNYTWASXBLKADD-UHFFFAOYSA-N,source_stereo_undefined,False,[],[4],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,1093027,DJBPWDZTKRFDAO-CABCVRRESA-N,fully_specified,True,[],[],[],
+main,1116181,KITGYVIOYOCIIE-QNMAEOQASA-N,fully_specified,True,[],[],[],
+main,CHEMBL3551642|CHEMBL3501310,JCUCOVYDTALPAK-ARFHVFGLSA-N,fully_specified,True,[],[],[],
+main,951839,HSBCPCBAYSNPTD-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,900399,URBTVTZTLQVLCO-VIFPVBQESA-N,fully_specified,True,[],[],[],
+main,35940148,LNLNELDBRUUZHS-AATRIKPKSA-N,fully_specified,True,[],[],[],
+main,1113206,BFONWEJKMSLMCY-QNRZBPGKSA-N,fully_specified,True,[],[],[],
+main,1117615,NJHSLELGHIYEBI-GQCTYLIASA-N,fully_specified,True,[],[],[],
+main,443740,ZGOIMQDFYLMPHM-KKBVYLPWSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3657187,BGILCZPKYGSHNZ-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL97495,BFRVWUBZABBEFX-MDZDMXLPSA-N,source_stereo_undefined,False,[],[7],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 7, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1991944,YRYUITSZIIQWIE-LPQFERQCSA-N,fully_specified,True,[],[],[],
+main,697867,AFQXBFSUWNVPRZ-SFYZADRCSA-N,fully_specified,True,[],[],[],
+main,555142,BDBGKYIBDXAVMX-UHFFFAOYSA-N,source_stereo_undefined,False,[],[3],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 3, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,686440,CINVEFJGNNNBJX-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,CHEMBL3185643|95592|1586759,JKRZOJADNVOXPM-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+main,1123130,WNJBUWVXSNLWEQ-HWKANZROSA-N,fully_specified,True,[],[],[],
+main,1097397,JGSOKMZFTIETOS-QEHWCHDUSA-N,fully_specified,True,[],[],[],
+main,CHEMBL1869371,OWHSTLLOZWTNTQ-UHFFFAOYSA-N,source_stereo_undefined,False,[],[4],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 4, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+main,CHEMBL1887355|595012,HOMAGVUCNZNWBC-UHFFFAOYSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_009,JLRBNHRVUDJZST-SYVYZGRRSA-N,source_stereo_undefined,False,"[""t20?,21?,22-,23+,24+,31+,32-,33+""]",[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 34, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 37, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_013,MHCPPQJOWQOWRX-RNDOAVKQSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_003,QWAUDBBYXZUJEF-LSFQRWECSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_014,AYYDQAXFDKMKKS-UFAVGQOXSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_006,AYYDQAXFDKMKKS-INCQTQEESA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_008,AYYDQAXFDKMKKS-RLWYSSEZSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_016,AYYDQAXFDKMKKS-LAMYZMNWSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_005,JGWSGGJIVDRVKW-MMHSPOANSA-N,source_stereo_undefined,False,"[""t23-,24+,25-,26?,31-,32-,33+""]",[34],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 34, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_002,WCVGTCOYQQYFCA-VIOQAPQTSA-N,source_stereo_undefined,False,"[""t20?,21?,24-,25+,26+,31+,32-,33-""]",[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 33, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 36, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_004,WCVGTCOYQQYFCA-KZBXRYCOSA-N,source_stereo_undefined,False,"[""t20?,21?,24-,25+,26+,31-,32-,33-""]",[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 33, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 36, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_001,WCVGTCOYQQYFCA-NQLXQSPTSA-N,source_stereo_undefined,False,"[""t20?,21?,24-,25-,26-,31+,32+,33+""]",[],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 33, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 36, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_010,HXCGANKUKQVKMN-MEPVACBNSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_011,TUEGFGQMISYVQG-CUGTYEMISA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_017,JGBYRUFEBLZCBP-XHMKHXMMSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_012,WSIZLFMTKOVRMC-LLNGGJAOSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_020,FGYCRFUZGXQRHB-HBTHVEHRSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_025,IADQKCXCPTVVLG-NFFOQMRRSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_007,RTJKUTSDULQLFA-JCJKWIDOSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_019,QYFJLFPMQBZNPI-XUGHRHSYSA-N,source_stereo_undefined,False,"[""t23?,26-,27+,28-,33+,34+,35-""]",[28],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 28, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_024,QYWWRNWFNPUSRB-DSEHJZOZSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_026,SVNSTQPORDJDFU-XSGFEHSESA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_021,OECWBGSVIXNMBR-WDBGIWFVSA-N,source_stereo_undefined,False,"[""t24-,25?,26+,27+,32+,33-,34-""]",[33],"[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 33, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.
+reinvent,REINVENT_027,PMITVDDXCLWOMO-DUECFFITSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_023,DJAVUWQVAQAISL-SHYQBGRZSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_018,BLCWXVFGHJFUMM-KPHIFTEYSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_028,SCUPMAUCQODUFY-AHNCAJPUSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_022,YAPCMAJKORZEII-WPZQTLMHSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_015,QRBCJDWJBDQTPW-IRMPCGGISA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_030,KFICSAOOGUDYOA-JBHLBACPSA-N,fully_specified,True,[],[],[],
+reinvent,REINVENT_029,DPLSWJVOKOFWRL-VJFGCWNVSA-N,source_stereo_undefined,False,"[""t20?,21?,22?,26-,27-,28+""]","[10, 11, 16]","[{""type"": ""Atom_Tetrahedral"", ""centered_on"": 10, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 11, ""specified"": ""Unspecified""}, {""type"": ""Atom_Tetrahedral"", ""centered_on"": 16, ""specified"": ""Unspecified""}]",A single 3D conformer must select a configuration not fixed by the source; exact full InChIKey preservation cannot be asserted.

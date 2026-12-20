@@ -1,0 +1,7 @@
+stage,passed_count,dropped_count,remaining_track_A,remaining_track_B,notes
+input,10458,0,9958,500,"10,458 input candidates"
+stage1_DILI,1594,8864,1115,479,DILI < 0.50
+stage2_systemic_toxicity,310,1284,41,269,"Sequential hERG, AMES, ClinTox < 0.50"
+stage3_oral_absorption,289,21,40,249,"Sequential HIA_Hou >= 0.70, Bioavailability_Ma >= 0.35"
+stage4_CYP3A4,289,0,40,249,CYP3A4_Veith < 0.70
+final_docking_selected,200,89,34,166,"priority_score ranked, with Track B quota where applicable"

@@ -1,0 +1,7 @@
+[
+  "docker",
+  "exec",
+  "fxr_gnina_work",
+  "gnina",
+  "--version"
+]

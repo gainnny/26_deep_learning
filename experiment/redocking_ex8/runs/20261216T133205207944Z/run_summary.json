@@ -1,0 +1,48 @@
+{
+  "run_id": "20261216T133205207944Z",
+  "status": "finalized_from_fresh_ex8_outputs_without_redocking",
+  "runtime": {
+    "container": "fxr_gnina_work",
+    "image": "gnina/gnina:v1.3.3",
+    "version": "gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.",
+    "mount_source": "C:\\Users\\user\\Desktop\\20251272_deep_learning",
+    "mount_destination": "/work"
+  },
+  "settings": {
+    "container": "fxr_gnina_work",
+    "image": "gnina/gnina:v1.3.3",
+    "exhaustiveness": 8,
+    "num_modes": 5,
+    "workers": 14,
+    "cpu_per_job": 1,
+    "center": [
+      11.313,
+      -14.166,
+      12.479
+    ],
+    "box": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "gpu": false,
+    "cache_reuse": false,
+    "main_dock_seed_base": 9000,
+    "reinvent_dock_seed_base": 5100
+  },
+  "counts": {
+    "main_input_original": 200,
+    "main_excluded_stereo": 58,
+    "main_eligible": 142,
+    "main_prepared": 142,
+    "main_docked_and_pose_verified": 142,
+    "reinvent_input_original": 30,
+    "reinvent_excluded_stereo": 8,
+    "reinvent_eligible": 22,
+    "reinvent_prepared": 22,
+    "reinvent_docked_and_pose_verified": 22
+  },
+  "stereo_failures": [],
+  "run_dir": "experiment\\redocking_ex8\\runs\\20261216T133205207944Z",
+  "logs_dir": "experiment\\redocking_ex8\\logs\\20261216T133205207944Z"
+}

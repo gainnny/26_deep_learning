@@ -1,0 +1,16 @@
+{
+  "engine": "GNINA v1.3.3 (Docker image gnina/gnina:v1.3.3)",
+  "receptor": "protein ATOM records only; water, hetero ligands and additives removed; Open Babel pH 7.4 protonation/PDBQT",
+  "ligand": "JN3 crystal SDF rigid-body randomized (seed 20261127), redocked in recorded 20 A box",
+  "seed": 4271,
+  "heavy_atom_rmsd_angstrom": 1.5784846890314634,
+  "passes_rmsd_lt_2A": true,
+  "best_pose_properties": {
+    "minimizedAffinity": "-12.49946",
+    "CNNscore": "0.9654528499",
+    "CNNaffinity": "7.5934600830",
+    "CNN_VS": "7.3311276436",
+    "CNNaffinity_variance": "0.0752614662"
+  },
+  "validation_note": "GNINA reported affinity/CNN properties are retained verbatim from output SDF."
+}

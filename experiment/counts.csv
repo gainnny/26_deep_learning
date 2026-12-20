@@ -1,0 +1,18 @@
+﻿stage,compound_count,ChEMBL37_count,COCONUT_count,ZINC20_count,notes
+initial_integrated_records,3708102,2897819,738793,71490,"Three source files; repeated ZINC tranche headers omitted (3 in the prior 3,708,105 count)."
+valid_standardized_records_before_dedup,3611356,,,,"Valid organic carbon-containing parents, MW<=1000; ZINC valid 71,490, rejected 0. Source-specific parse-valid counts were not retained in checkpoint; no source split imputed."
+duplicate_records_collapsed,199100,,,,InChIKey duplicates merged; IDs/source_db aggregated. A duplicate record can belong to multiple sources; per-source attribution was not retained.
+unique_structures_before_controls,3412256,2733439,688714,71483,Unique standardized structures from all three libraries.
+known_NR1H4_positive_controls_separated,3331,3331,93,1,All ChEMBL NR1H4 activity InChIKeys.
+after_positive_control_separation,3408925,2730108,688621,71482,
+PAINS_removed,200401,152675,54088,475,RDKit FilterCatalog PAINS A/B/C.
+after_PAINS,3208524,2577433,634533,71007,
+Ro5_or_SAscore_removed,691178,390260,326432,879,Ro5 violations>1 or SAscore>4.5.
+clean_pool_after_all_filters,2517346,2187173,308101,70128,data/merged_clean_pool.csv.
+Track_A_cyclic_candidates,2478105,2169129,285381,68526,Eligible RingCount>=1.
+Track_A_unique_Bemis_Murcko_scaffolds,770422,707543,73502,15786,Distinct eligible cyclic scaffolds; source counts indicate at least one member from each source.
+Track_A_cyclic_representatives,1023406,926214,92331,14627,Up to 2 per scaffold; rank QED-0.1*SAscore.
+Track_B_acyclic_candidates,39241,18044,22720,1602,Eligible RingCount==0.
+Track_B_LeaderPicker_clusters,12093,7496,6713,785,Distinct nearest-leader clusters; source counts indicate at least one member from each source.
+Track_B_acyclic_representatives,18217,9521,9115,973,Up to 2 per cluster; rank QED-0.1*SAscore.
+final_selected_representatives,1041623,935735,101446,15600,Combined cyclic and acyclic representatives.

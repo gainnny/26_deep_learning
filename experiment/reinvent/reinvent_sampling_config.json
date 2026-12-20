@@ -1,0 +1,30 @@
+{
+    "run_type": "sampling",
+    "device": "cpu",
+    "version": 4,
+    "tb_logdir": null,
+    "json_out_config": "reinvent_sampling_config.json",
+    "seed": null,
+    "parameters": {
+        "model_file": "C:/Users/user/Desktop/20251272_deep_learning/experiment/reinvent/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior",
+        "num_smiles": 400,
+        "smiles_file": "C:/Users/user/Desktop/20251272_deep_learning/experiment/reinvent/reinvent_seeds.smi",
+        "target_smiles_path": "",
+        "sample_strategy": "multinomial",
+        "output_file": "C:/Users/user/Desktop/20251272_deep_learning/experiment/reinvent/reinvent_sampling_raw.csv",
+        "target_nll_file": "target_nll.csv",
+        "unique_molecules": false,
+        "randomize_smiles": true,
+        "isomeric_smiles": false,
+        "temperature": 1.0
+    },
+    "scoring": null,
+    "scheduler": null,
+    "responder": null,
+    "filter": null,
+    "stage": null,
+    "learning_strategy": null,
+    "diversity_filter": null,
+    "intrinsic_penalty": null,
+    "inception": null
+}

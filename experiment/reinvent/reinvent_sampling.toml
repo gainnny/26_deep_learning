@@ -1,0 +1,13 @@
+run_type = "sampling"
+device = "cpu"
+json_out_config = "reinvent_sampling_config.json"
+
+[parameters]
+model_file = "C:/Users/user/Desktop/20251272_deep_learning/experiment/reinvent/pubchem_ecfp4_with_count_with_rank_reinvent4_dict_voc.prior"
+smiles_file = "C:/Users/user/Desktop/20251272_deep_learning/experiment/reinvent/reinvent_seeds.smi"
+sample_strategy = "multinomial"
+temperature = 1.0
+output_file = "C:/Users/user/Desktop/20251272_deep_learning/experiment/reinvent/reinvent_sampling_raw.csv"
+num_smiles = 400
+unique_molecules = false
+randomize_smiles = true

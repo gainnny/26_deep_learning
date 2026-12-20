@@ -1,0 +1,18 @@
+{
+  "engine": "GNINA v1.3.3, CPU mode, 14 parallel jobs, 8 exhaustiveness, 5 poses, CNN rescore",
+  "successful": 200,
+  "failed": 0,
+  "ranking": "final_score = 0.40 activity percentile + 0.20 inverse DILI percentile + 0.40 inverse Vina affinity percentile; heuristic, no calibration",
+  "track_comparison": {
+    "cyclic": {
+      "n": 34,
+      "mean_kcal_mol": -7.564708235294118,
+      "best_kcal_mol": -13.01826
+    },
+    "acyclic": {
+      "n": 166,
+      "mean_kcal_mol": -5.092665421686747,
+      "best_kcal_mol": -8.27175
+    }
+  }
+}
