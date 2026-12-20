@@ -55,7 +55,18 @@ description: NR1H4/FXR 가상 스크리닝 및 REINVENT 산출물을 바탕으�
 
 ## 4. 실제 폴더 산출물 교차 검증 및 핵심 기준
 
-보고서에 넣는 **모든 수치는 실제 폴더 내 저장된 산출물(`experiment/report_alignment/*_corrected.csv` 등)을 파이썬으로 직접 읽어 교차 검증**하고, 비율(%)은 분자·분모를 코드로 계산해 확인한다.
+보고서의 수치는 `experiment/validation_summary.json`과 저장된 산출물(`experiment/report_alignment/*_corrected.csv` 등)을 대조한다. 비율은 JSON의 정수 분자·분모로 계산한다. JSON 생성 기준은 `experiment/build_validation_summary.py`에 기록되어 있다.
+
+### GitHub 클론에서의 데이터 검증
+
+| GitHub에서 제외된 원본 | 로컬 크기 | 데이터 행 수 | 검증 항목 |
+|---|---:|---:|---|
+| `experiment/selected_representatives.csv` | 233,316,015 bytes | 1,041,623 | 고유 InChIKey, Track별 행 수, Track A 고유 scaffold ID 770,422개, Track B 고유 cluster ID 12,093개, REINVENT 비교 분모 |
+| `data/merged_clean_pool.csv` | 586,523,966 bytes | 2,517,346 | 정제 풀 행 수와 고유 InChIKey 수 |
+
+정확한 행 수, 컬럼명, 파일 크기 및 계산 결과는 `experiment/validation_summary.json`에 둔다. JSON에는 ADMET 7개 조건의 통과 수와 Track별 수(289개 중 Track B 249개), 도킹 후보 수와 Track별 수(200개 중 Track B 166개), 표 2 rank 8의 CNNaffinity 정밀 값, REINVENT 화학 공간 통계 및 68/382 통과율을 기록한다. REINVENT의 유사도 및 scaffold 통계는 전체 대표 풀 비교 산출물 `experiment/reinvent_chemical_space_summary.csv`의 원래 정밀도를 보존한다.
+
+ChEMBL·COCONUT·ZINC 원본과 SQLite 체크포인트도 GitHub에서 제외되지만, 이 보고서의 수치 검증은 원본 입력을 직접 읽지 않는다. 집계 검증값은 추적 가능한 저장 산출물에 있다. 원본 파일이 있는 환경에서는 `python experiment/build_validation_summary.py`로 JSON을 다시 계산할 수 있다. 원본이 없는 클론 환경에서는 JSON과 저장 산출물로 같은 항목을 대조한다.
 
 1. **초기 풀 및 대표 선발:**
    - 실제 통합 입력: **`3,708,102`건** (`ChEMBL 37` `2,897,819` + `COCONUT` `738,793` + `ZINC20` `71,490`)
@@ -176,7 +187,7 @@ description: NR1H4/FXR 가상 스크리닝 및 REINVENT 산출물을 바탕으�
    - 경로/파일명: `.csv`, `.json`, `.py`, `.uri`, `ZINC-downloader-2D-smi.uri`, `data/`, `experiment/`
    - 내부 지침/메모성 문구: `자체 점검 결과`, `본문 기술`, `통합 해석 및 한계`, `핵심 한계`, `목표 5개`, `포함되지 않았`
    - 오타: `작전제`, `효율와`, `점스는`, `CnetScore`, `공인교`
-4. **데이터·표 구조 교차 검증:** 실제 폴더 산출물 대비 수치 일치, 데이터 표 `5개`(`1×2` 이미지 배치용 표 제외), `표 1` 데이터 `3행`, `표 2` 8행(`CHEMBL1496609|4342834`) `CNNaffinity (pK)` 값 `6.7073`
+4. **데이터·표 구조 교차 검증:** JSON 및 저장 표와 수치 일치, 데이터 표 `5개`(`1×2` 이미지 배치용 표 제외), `표 1` 데이터 `3행`, `표 2` 8행(`CHEMBL1496609|4342834`) `CNNaffinity (pK)` 정확값 `6.7072558403` (표 표시값 `6.7073`)
 5. **분모·비율 논리 검증:** `ADMET 7필터 통과 풀 289개 중 Track B 249개(86.2%)`, `도킹 선발 200개 중 Track B 166개(83.0%)`, `고유 Murcko scaffold 범주 103개 중 84개(81.6%)`, `REINVENT ADMET 통과율 68/382(17.8%)`
 6. **맞춤법 검토:** 생성된 DOCX의 모든 문단과 표 셀 텍스트를 읽어 어색한 조사·오탈자·중복 단어가 없는지 확인
 7. 그림 `13장` 전체 삽입 및 1페이지(`Executive Summary` + 전체 흐름도) 배치 여부, PDF 렌더링 가능 시 `20페이지 이하` 확인

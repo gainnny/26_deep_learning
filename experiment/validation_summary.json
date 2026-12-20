@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "generated_by": "experiment/build_validation_summary.py",
+  "source_files": {
+    "selected_representatives": {
+      "path": "experiment/selected_representatives.csv",
+      "bytes": 233316015,
+      "data_rows_excluding_header": 1041623,
+      "columns": [
+        "ID",
+        "InChIKey",
+        "canonical_smiles",
+        "source_db",
+        "track",
+        "scaffold_or_cluster_id",
+        "MW",
+        "cLogP",
+        "QED",
+        "SAscore",
+        "Ro5_violations"
+      ]
+    },
+    "merged_clean_pool": {
+      "path": "data/merged_clean_pool.csv",
+      "bytes": 586523966,
+      "data_rows_excluding_header": 2517346,
+      "columns": [
+        "ID",
+        "InChIKey",
+        "canonical_smiles",
+        "source_db",
+        "MW",
+        "cLogP",
+        "QED",
+        "SAscore",
+        "Ro5_violations",
+        "RingCount",
+        "Bemis_Murcko_scaffold",
+        "PAINS_match",
+        "selection_score"
+      ]
+    },
+    "admet_predictions_full": {
+      "path": "experiment/admet_predictions_full.csv",
+      "bytes": 18964516,
+      "data_rows_excluding_header": 10458
+    },
+    "docking_results_200_corrected": {
+      "path": "experiment/report_alignment/docking_results_200_corrected.csv",
+      "bytes": 380976,
+      "data_rows_excluding_header": 200
+    },
+    "top_candidates_summary_corrected": {
+      "path": "experiment/report_alignment/top_candidates_summary_corrected.csv",
+      "bytes": 3096,
+      "data_rows_excluding_header": 15
+    },
+    "reinvent_chemical_space_summary": {
+      "path": "experiment/reinvent_chemical_space_summary.csv",
+      "bytes": 919,
+      "data_rows_excluding_header": 1
+    },
+    "reinvent_admet_pass": {
+      "path": "experiment/reinvent_admet_pass.csv",
+      "bytes": 130163,
+      "data_rows_excluding_header": 68
+    }
+  },
+  "calculations": {
+    "clean_pool": {
+      "rows": 2517346,
+      "unique_InChIKey": 2517346,
+      "basis": "CSV data rows and distinct non-empty InChIKey values; no normalization or rounding."
+    },
+    "selected_representatives": {
+      "rows": 1041623,
+      "unique_InChIKey": 1041623,
+      "tracks": {
+        "acyclic": {
+          "rows": 18217,
+          "unique_InChIKey": 18217,
+          "unique_scaffold_or_cluster_id": 12093
+        },
+        "cyclic": {
+          "rows": 1023406,
+          "unique_InChIKey": 1023406,
+          "unique_scaffold_or_cluster_id": 770422
+        }
+      },
+      "basis": "CSV data rows; distinct non-empty InChIKey and scaffold_or_cluster_id grouped by the literal track value."
+    },
+    "admet": {
+      "input_rows": 10458,
+      "criteria": [
+        {
+          "column": "DILI",
+          "operator": "<",
+          "threshold": 0.5
+        },
+        {
+          "column": "hERG",
+          "operator": "<",
+          "threshold": 0.5
+        },
+        {
+          "column": "AMES",
+          "operator": "<",
+          "threshold": 0.5
+        },
+        {
+          "column": "ClinTox",
+          "operator": "<",
+          "threshold": 0.5
+        },
+        {
+          "column": "HIA_Hou",
+          "operator": ">=",
+          "threshold": 0.7
+        },
+        {
+          "column": "Bioavailability_Ma",
+          "operator": ">=",
+          "threshold": 0.35
+        },
+        {
+          "column": "CYP3A4_Veith",
+          "operator": "<",
+          "threshold": 0.7
+        }
+      ],
+      "passing_rows": 289,
+      "passing_tracks": {
+        "acyclic": 249,
+        "cyclic": 40
+      },
+      "basis": "All seven conditions applied conjunctively to each row using the recorded numeric columns and thresholds."
+    },
+    "docking": {
+      "rows": 200,
+      "track_counts": {
+        "acyclic": 166,
+        "cyclic": 34
+      },
+      "basis": "Literal track values in docking_results_200_corrected.csv."
+    },
+    "candidate_table_check": {
+      "table_rows": 15,
+      "row_8_ID": "CHEMBL1496609|4342834",
+      "row_8_CNNaffinity_pK_exact": "6.7072558403",
+      "basis": "Rank 8 selected by integer final_rank from top_candidates_summary_corrected.csv; original decimal string retained."
+    },
+    "reinvent": {
+      "metrics": {
+        "raw_generated_rows": "1200",
+        "raw_valid_generated_rows": "1193",
+        "raw_invalid_generated_rows": "7",
+        "raw_unique_valid_generated_structures": "842",
+        "known_InChIKey_rejected": "1",
+        "quality_novel_retained_structures": "382",
+        "retained_output_rows": "382",
+        "retained_valid_rows": "382",
+        "retained_invalid_rows": "0",
+        "retained_unique_valid_structures": "382",
+        "representative_screen_pool_structures": "1041623",
+        "retained_exact_structure_overlap_with_screen_pool": "0",
+        "retained_unique_structures_new_to_screen_pool": "382",
+        "unique_generated_murcko_scaffolds_including_acyclic": "103",
+        "novel_murcko_scaffolds_vs_screen_pool": "84",
+        "novel_murcko_scaffold_fraction": "0.8155339805825242",
+        "morgan_radius": "2",
+        "morgan_fp_size": "2048",
+        "morgan_include_chirality": "False",
+        "similarity_comparison_n": "382",
+        "max_tanimoto_mean": "0.8014013767242432",
+        "max_tanimoto_median": "0.798734188079834",
+        "max_tanimoto_q10": "0.7024725079536438",
+        "max_tanimoto_q25": "0.7409487962722778",
+        "max_tanimoto_q75": "0.8333333134651184",
+        "max_tanimoto_q90": "1.0",
+        "max_tanimoto_max": "1.0"
+      },
+      "admet_passing_rows": 68,
+      "admet_denominator": 382,
+      "admet_pass_fraction_exact": 0.17801047120418848,
+      "basis": "Chemical-space/similarity/scaffold metrics are preserved verbatim from the tracked one-row summary produced by the original full-pool comparison. ADMET numerator is the row count of the retained REINVENT ADMET-pass output; denominator is the tracked QC retained-structure count."
+    }
+  }
+}
